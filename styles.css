@@ -2824,3 +2824,12 @@ body {
   padding: 6px;
   background: #ffffff;
 }
+
+/* link do site da loja nos depoimentos de clientes */
+a.rc-site {
+  text-decoration: none;
+  transition: color .3s ease;
+}
+
+a.rc-site span { display: inline; font-size: 12px; }
+a.rc-site:hover { color: #a9a882; }
