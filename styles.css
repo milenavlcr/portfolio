@@ -2805,3 +2805,22 @@ body {
   line-height: 1.6;
   color: rgba(255, 255, 255, .55);
 }
+
+/* Recomendações: subtítulos e cartões de clientes (2026-12-01) */
+.rc-sub {
+  margin-top: 40px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, .55);
+}
+
+.rc-sub + .rc-grid { margin-top: 18px; }
+.rc-sub-clients { margin-top: 64px; }
+
+.rc-card figcaption img.rc-logo {
+  object-fit: contain;
+  padding: 6px;
+  background: #ffffff;
+}
