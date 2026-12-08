@@ -61,3 +61,12 @@ const spy = new IntersectionObserver(entries => {
   });
 }, { rootMargin: '-45% 0px -50% 0px' });
 document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
+
+/* Se o endereço aponta para algo dentro de uma expansão fechada, abre a expansão */
+function openTarget() {
+  const el = location.hash && document.querySelector(location.hash);
+  const box = el && el.closest('details');
+  if (box && !box.open) { box.open = true; el.scrollIntoView(); }
+}
+window.addEventListener('hashchange', openTarget);
+openTarget();

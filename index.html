@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=2026-12-09e">
+  <link rel="stylesheet" href="styles.css?v=2026-12-10c">
 </head>
 
 <body>
@@ -39,10 +39,10 @@
     </a>
 
     <nav class="nav" id="nav" aria-label="Seções">
+      <a href="#resultados">Resultados</a>
       <a href="#experiencia">Experiência</a>
-      <a href="#casos">Casos</a>
-      <a href="#projetos">Projetos</a>
-      <a href="#metodo">Como trabalho</a>
+      <a href="#projetos">Projetos e cases</a>
+      <a href="#metodo">Método</a>
       <a href="#recomendacoes">Recomendações</a>
       <a href="#contato">Contato</a>
       <a class="nav-cv" href="public/document/CV Milena Valença - Produto.pdf" target="_blank" rel="noopener">Currículo (PDF)</a>
@@ -57,7 +57,7 @@
 
   <main id="main">
 
-    <!-- ============ HERO ============ -->
+    <!-- ============ 1. APRESENTAÇÃO ============ -->
     <section class="hero" id="hero">
       <div class="hero-meta">
         <figure class="hero-photo" data-mask>
@@ -82,125 +82,101 @@
 
         <div class="hero-foot" data-reveal>
           <p class="hero-lede">
-            Conecto experiência do cliente, operações e produto em SaaS. Investigo problemas com dados,
-            trabalho lado a lado com Produto e Engenharia e uso IA e automação para chegar à solução mais rápido.
-            <strong>A análise e as decisões são minhas.</strong>
+            Atuo entre Product Operations, implementação de IA e Customer Experience em SaaS:
+            investigo o problema com dados, defino o caminho e acompanho a solução até a produção, junto com Produto e Engenharia.
           </p>
           <div class="hero-ctas">
-            <a class="btn btn-accent" href="#casos">Ver estudos de caso <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-accent" href="#projetos">Ver projetos e cases <span aria-hidden="true">↓</span></a>
             <a class="btn btn-line" href="https://calendar.app.google/kcjK7aw3rtmjyRnf8" target="_blank" rel="noopener">Agendar conversa <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ RESULTADOS ============ -->
+    <!-- ============ 2. RESULTADOS ============ -->
     <section class="results" id="resultados" aria-labelledby="results-title">
       <header class="sec-head">
         <span class="sec-num">01</span>
-        <h2 id="results-title" class="sec-title">Evidências, <em>não adjetivos.</em></h2>
-        <p class="sec-note">Indicadores da Yavendió! (jun – nov 2026). Cada número diz de onde vem.</p>
+        <h2 id="results-title" class="sec-title">Resultados, <em>com contexto.</em></h2>
+        <p class="sec-note">Na Yavendió!, SaaS de IA para e-commerce, em 2026.</p>
       </header>
 
-      <div class="r-grid">
-        <div class="r r-main" data-reveal>
-          <span class="r-label">Casos analisados</span>
+      <div class="r4" data-reveal>
+        <div class="r4-item">
           <span class="r-num" data-count="117">117</span>
-          <p class="r-text">Atendimentos de 24 lojas, investigados um a um, num recorte de 30 dias.</p>
-          <span class="r-src">Recorte de 30 dias · 24 lojas</span>
+          <p class="r4-label">casos analisados</p>
+          <p class="r4-ctx">em 30 dias, de 24 lojas</p>
         </div>
-
-        <div class="r r-ratio" data-reveal>
-          <span class="r-label">Resolvidos na própria sessão</span>
+        <div class="r4-item">
           <span class="r-num"><span data-count="56">56</span><small>%</small></span>
-          <div class="meter" role="img" aria-label="56 de cada 100 casos resolvidos sem depender do time técnico">
-            <i style="--v:56%"></i>
-          </div>
-          <p class="r-text">Sem depender do time técnico.</p>
-          <span class="r-src">Dos mesmos 117 casos</span>
+          <p class="r4-label">resolvidos na própria sessão</p>
+          <p class="r4-ctx">dos 117, sem depender do time técnico</p>
         </div>
-
-        <div class="r r-flow" data-reveal>
-          <span class="r-label">Do suporte para o produto</span>
-          <div class="flow">
-            <div><span class="r-num r-num-m" data-count="35">35</span><span class="flow-cap">tickets encaminhados a Produto e Engenharia</span></div>
-            <span class="flow-arrow" aria-hidden="true">→</span>
-            <div><span class="r-num r-num-m hl" data-count="20">20</span><span class="flow-cap">desses 35 foram para produção</span></div>
-          </div>
-          <div class="bars" aria-hidden="true">
-            <span style="--n:35"></span><span class="on" style="--n:20"></span>
-          </div>
-          <p class="r-text">20 dos 35 tickets chegaram à produção, em 6,5 dias em média.</p>
-          <span class="r-src">Período na Yavendió!</span>
+        <div class="r4-item">
+          <span class="r-num" data-count="35">35</span>
+          <p class="r4-label">tickets encaminhados</p>
+          <p class="r4-ctx">a Produto e Engenharia</p>
         </div>
-
-        <div class="r r-cat" data-reveal>
-          <span class="r-label">Produtos reorganizados</span>
-          <span class="r-num r-num-m" data-count="919">919</span>
-          <p class="r-text">Produtos que já existiam numa loja e foram reorganizados de 13 categorias soltas para 6 principais. Não são os mais de 500 que cadastrei. <a href="#caso-vitrine">Ver o caso</a></p>
-          <span class="r-src">1 loja · Chik Bijux</span>
-        </div>
-
-        <div class="r r-lang" data-reveal>
-          <span class="r-label">Atuação bilíngue</span>
-          <span class="r-num r-num-m">PT<span class="slash">/</span>ES</span>
-          <p class="r-text">Atendimento, implementação e documentação com times e lojas do Brasil e da América Latina.</p>
+        <div class="r4-item r4-hl">
+          <span class="r-num" data-count="20">20</span>
+          <p class="r4-label">desses 35 em produção</p>
+          <p class="r4-ctx">em 6,5 dias, em média</p>
         </div>
       </div>
+      <div class="bars r4-bars" data-reveal aria-hidden="true"><span style="--n:35"></span><span class="on" style="--n:20"></span></div>
     </section>
 
-    <!-- ============ EXPERIÊNCIA ============ -->
+    <!-- ============ 3. EXPERIÊNCIA ============ -->
     <section class="exp" id="experiencia" aria-labelledby="exp-title">
       <header class="sec-head">
         <span class="sec-num">02</span>
-        <h2 id="exp-title" class="sec-title">Onde o cliente, o produto <em>e a IA se encontram.</em></h2>
+        <h2 id="exp-title" class="sec-title">Experiência <em>profissional.</em></h2>
       </header>
 
-      <article class="feature">
-        <div class="feature-top" data-reveal>
+      <article class="job job-main" data-reveal>
+        <div class="job-head">
           <img class="feature-logo" src="assets/logos/yavendio.svg" alt="Yavendió!" width="140" height="40">
-          <p class="feature-context">
-            SaaS internacional de IA para e-commerce: vendedores de IA que atendem e vendem pelo WhatsApp
-            para lojas do Brasil e da América Latina. Operação bilíngue, com times em vários países.
-          </p>
-          <p class="mono feature-when">jun — nov 2026 · PJ · remoto</p>
+          <p class="mono">jun — nov 2026 · PJ · remoto</p>
         </div>
+        <div class="job-body">
+          <p class="job-ctx">SaaS internacional de IA para e-commerce, com vendedores de IA no WhatsApp para lojas do Brasil e da América Latina.</p>
 
-        <!-- Cargo e atuação ampliada -->
-        <ol class="ladder" data-reveal aria-label="Cargo e atuação ampliada na Yavendió!">
-          <li class="rung">
-            <span class="rung-step">Cargo</span>
-            <span class="rung-date">jun — nov 2026</span>
-            <h3 class="rung-title">CX &amp; AI Support Specialist</h3>
-            <p class="rung-text">Atendimento bilíngue às lojas, implementação do Vendedor IA e investigação dos casos que chegavam.</p>
-          </li>
-          <li class="rung-link" aria-hidden="true"><span>a partir de set 2026, junto ao cargo</span></li>
-          <li class="rung rung-up">
-            <span class="rung-step">Atuação ampliada</span>
-            <span class="rung-date">set — nov 2026</span>
-            <h3 class="rung-title">Product Operations</h3>
-            <p class="rung-text">Além das responsabilidades de Customer Experience e suporte à IA, passei a contribuir diretamente com demandas de Product Operations, em colaboração com a liderança e os times de tecnologia.</p>
-          </li>
-        </ol>
+          <ol class="ladder" aria-label="Cargo e atuação assumida na Yavendió!">
+            <li class="rung">
+              <span class="rung-step">Cargo · jun — nov 2026</span>
+              <h3 class="rung-title">CX &amp; AI Support Specialist</h3>
+            </li>
+            <li class="rung-link" aria-hidden="true"><span>por iniciativa própria</span></li>
+            <li class="rung rung-up">
+              <span class="rung-step">Atuação assumida · a partir de set 2026</span>
+              <h3 class="rung-title">Product Operations</h3>
+              <p class="rung-text">Assumi essas demandas por iniciativa própria, com o acompanhamento da liderança, além das responsabilidades de CX e suporte à IA.</p>
+            </li>
+          </ol>
 
-        <div class="feature-cols" data-reveal>
-          <div>
-            <h3 class="h-small">Responsabilidades no período</h3>
-            <ul class="ticks">
-              <li>Implementei o Vendedor IA para clientes da América Latina, do onboarding técnico ao Go Live.</li>
-              <li>Investiguei bugs com dados e documentei cada caso com contexto e passos para reproduzir.</li>
-              <li>Separei bug de plataforma de ajuste de configuração antes de escalar. <a href="#caso-criterio">Caso 02</a></li>
-              <li>Conduzi o Q&amp;A semanal da Comunidade Yavendió! Brasil com os lojistas.</li>
-            </ul>
-          </div>
-          <div>
-            <h3 class="h-small">O que construí e liderei</h3>
+          <ul class="ticks">
+            <li>Implementação do Vendedor IA para clientes da América Latina, do onboarding técnico ao Go Live.</li>
+            <li>Investigação de bugs com dados e tickets claros para Produto e Engenharia.</li>
+            <li>Triagem entre bug de plataforma e ajuste de configuração antes de escalar.</li>
+          </ul>
+
+          <p class="job-wins"><span class="mono">Destaques</span>
+            <a href="#caso-vitrine">vitrine que virou funcionalidade</a>
+            <a href="#caso-conta">conta estratégica</a>
+            <a href="#projeto-aicade">AI-CADE</a>
+          </p>
+
+          <details class="more ">
+          <summary><span>Ver mais sobre a Yavendió!</span><i aria-hidden="true"></i></summary>
+          <div class="more-body">
             <dl class="owned">
-              <div><dt>Catálogos</dt><dd>Cadastrei mais de 500 produtos (531), com 1.562 variantes e 1.383 fotos, em 9 lojas. Numa delas, o catálogo foi de 215 para 500 produtos em um dia. São cadastros novos; os 919 do caso Chik Bijux já existiam e foram reorganizados.</dd></div>
-              <div><dt>Conta em risco</dt><dd>Organizei os casos de uma loja estratégica e acompanhei cada ticket com a engenharia até a produção. <a href="#caso-conta">Caso 03</a></dd></div>
-              <div><dt>AI-CADE</dt><dd>Criei um agente que diagnostica falhas de comportamento dos vendedores de IA. <a href="#projeto-aicade">Ver projeto</a></dd></div>
+              <div><dt>Catálogos</dt><dd>Cadastrei mais de 500 produtos (531), com 1.562 variantes e 1.383 fotos, em 9 lojas. Numa delas, o catálogo foi de 215 para 500 produtos em um dia. São cadastros novos, diferentes dos 919 produtos reorganizados no caso Chik Bijux.</dd></div>
+              <div><dt>Comunidade Brasil</dt><dd>Conduzi o Q&amp;A semanal da Comunidade Yavendió! Brasil com os lojistas.</dd></div>
+              <div><dt>Conta em risco</dt><dd>Organizei os casos de uma loja estratégica e acompanhei cada ticket com a engenharia até a produção.</dd></div>
+              <div><dt>AI-CADE</dt><dd>Criei um agente que diagnostica falhas de comportamento dos vendedores de IA.</dd></div>
             </dl>
           </div>
+        </details>
         </div>
       </article>
 
@@ -209,9 +185,9 @@
           <span class="mono t-date">2026 — atual</span>
           <div>
             <h3 class="t-title">Freelance · Sites com IA</h3>
-            <p class="t-sub">Autônoma · Clientes: Severo's Gourmet e Andresa Lima</p>
+            <p class="t-sub">Severo's Gourmet e Andresa Lima</p>
           </div>
-          <p class="t-text">Sites para pequenos negócios que vendem e agendam pelo WhatsApp, do conteúdo à publicação. <a href="#projetos">Ver projetos</a></p>
+          <p class="t-text">Sites para pequenos negócios que vendem e agendam pelo WhatsApp. <a href="#projetos">Ver projetos</a></p>
         </article>
 
         <article class="t-row" data-reveal>
@@ -220,51 +196,162 @@
             <h3 class="t-title">Sopha Tecnologia</h3>
             <p class="t-sub">User Experience Jr (CX &amp; UX) · Suporte N1</p>
           </div>
-          <p class="t-text">Primeiro ponto de contato dos clientes. Mapeei a distância entre a proposta da ferramenta e o uso real nas lojas e recomendei ajustes de adoção e usabilidade.</p>
+          <p class="t-text">SaaS para lojas. Fui o primeiro ponto de contato dos clientes e mapeei a distância entre a proposta da ferramenta e o uso real, com recomendações de adoção e usabilidade.</p>
         </article>
 
         <article class="t-row" data-reveal>
           <span class="mono t-date">jul 2020 — abr 2025</span>
           <div>
             <h3 class="t-title">Cartão de TODOS</h3>
-            <ul class="t-roles">
-              <li><span class="mono">set 2021 — abr 2025</span>Customer Relationship &amp; Collections Analyst</li>
-              <li><span class="mono">jul 2020 — ago 2021</span>Data Quality &amp; CX Operations Analyst</li>
-            </ul>
+            <p class="t-sub">Customer Relationship &amp; Collections Analyst · Data Quality &amp; CX Operations Analyst</p>
           </div>
-          <p class="t-text">Quase cinco anos em relacionamento, retenção e operações. Liderança informal da equipe de conciliação, negociação com foco em retenção e controles para rastrear contratos.</p>
+          <p class="t-text">Quase cinco anos em relacionamento, retenção, qualidade de dados e operações, com liderança informal da equipe de conciliação.</p>
         </article>
       </div>
 
       <div class="edu" data-reveal>
         <p><span class="kicker">Formação</span> Administração · Pós-graduação em Engenharia de Software (em andamento)</p>
-        <a class="link-arrow" href="public/document/CV Milena Valença - Produto.pdf" target="_blank" rel="noopener">Baixar currículo <span aria-hidden="true">↓</span></a>
+        <a class="btn btn-dark" href="public/document/CV Milena Valença - Produto.pdf" target="_blank" rel="noopener">Baixar currículo <span aria-hidden="true">↓</span></a>
       </div>
     </section>
 
-    <!-- ============ CASOS ============ -->
-    <section class="cases" id="casos" aria-labelledby="cases-title">
+    <!-- ============ 4. PROJETOS E ESTUDOS DE CASO ============ -->
+    <section class="work" id="projetos" aria-labelledby="work-title">
       <header class="sec-head">
         <span class="sec-num">03</span>
-        <h2 id="cases-title" class="sec-title">Três casos, <em>do problema ao resultado.</em></h2>
-        <p class="sec-note">Todos na Yavendió!, em 2026. Mesma estrutura em cada um: problema, investigação, decisão, execução e resultado.</p>
+        <h2 id="work-title" class="sec-title">Projetos <em>e estudos de caso.</em></h2>
+        <p class="sec-note">O resumo de cada um aparece primeiro. Os detalhes abrem em “Ver detalhes” e “Ver estudo de caso”.</p>
       </header>
 
-      <!-- Caso 1 -->
-      <article class="case case-lead" id="caso-vitrine">
-        <div class="case-head" data-reveal>
-          <span class="case-num">01</span>
-          <div>
-            <p class="mono">Discovery e protótipo · Chik Bijux</p>
-            <h3 class="case-title">Uma vitrine que virou funcionalidade da plataforma.</h3>
-          </div>
-          <div class="case-links">
-            <a href="https://store.yavendio.com/br/chik-bijux" target="_blank" rel="noopener">ver a loja ↗</a>
-            <a href="public/prototipo/catalogo.html" target="_blank" rel="noopener">ver protótipo ↗</a>
-          </div>
-        </div>
+      <p class="sub-label" data-reveal>Projetos independentes</p>
 
-        <div class="case-visual cv-catalog">
+      <article class="indie" id="projeto-severos">
+        <div class="indie-stage">
+          <figure class="browser" data-mask>
+            <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>severosgourmet.github.io</span></div>
+            <img src="assets/projetos/severos-desktop.jpg" alt="Site do Severo's Gourmet no computador: abertura com o gelato e o botão Pedir no WhatsApp" loading="lazy" width="1600" height="1000">
+          </figure>
+          <figure class="phone phone-float" data-mask>
+            <img src="assets/projetos/severos-cardapio.jpg" alt="Site do Severo's Gourmet no celular: cardápio com os sabores e a marcação de disponível" loading="lazy" width="646" height="1398">
+          </figure>
+        </div>
+        <div class="indie-body" data-reveal>
+          <div class="indie-head">
+            <p class="mono">Freelance · 2026 · <span class="status status-on">no ar</span></p>
+            <h3 class="proj-title">Severo's Gourmet</h3>
+          </div>
+          <dl class="item-facts">
+            <div><dt>Contexto</dt><dd>Gelateria artesanal de Paulista e Olinda que vende pelo WhatsApp.</dd></div>
+            <div><dt>Minha contribuição</dt><dd>Estrutura, conteúdo e construção do site com Claude Code.</dd></div>
+            <div><dt>Entrega</dt><dd>Site no ar com sacola que envia o pedido pronto ao WhatsApp e estoque no Google Planilhas.</dd></div>
+          </dl>
+          <a class="link-arrow" href="https://severosgourmet.github.io/" target="_blank" rel="noopener">severosgourmet.github.io <span aria-hidden="true">↗</span></a>
+        </div>
+        <details class="more more-wide">
+          <summary><span>Ver detalhes do projeto</span><i aria-hidden="true"></i></summary>
+          <div class="more-body">
+<dl class="psf">
+            <div><dt>Ponto de partida</dt><dd>A loja vende pelo WhatsApp, e os sabores disponíveis mudam conforme a produção. Defini a estrutura do site a partir desse jeito de vender.</dd></div>
+            <div><dt>Solução</dt><dd>Um site de uma página com cardápio, novidades da estação, eventos e uma sacola que monta o pedido completo.</dd></div>
+          </dl>
+<ul class="features">
+            <li><b>Sacola de pedido</b>Vários sabores, endereço e pagamento. O pedido chega pronto no WhatsApp da loja, com a taxa de entrega da cidade.</li>
+            <li><b>Estoque no Google Planilhas</b>O dono marca cada sabor como Disponível ou Em produção pelo celular, e o site se atualiza sozinho.</li>
+            <li><b>Sem custo de hospedagem</b>Publicado no GitHub Pages.</li>
+          </ul>
+<p class="tags">Claude Code · MCP · HTML · CSS · JavaScript · Google Planilhas · GitHub Pages</p>
+<div class="howto" aria-label="Como a planilha, o site e a sacola se conectam">
+          <figure class="howto-step sheet" data-reveal>
+            <p class="howto-n"><span>01</span>O dono atualiza a planilha pelo celular</p>
+            <table>
+              <thead><tr><th scope="col">Sabor</th><th scope="col">Situação</th></tr></thead>
+              <tbody>
+                <tr><td>Biscoff</td><td>Disponível</td></tr>
+                <tr><td>Supermaltine</td><td>Disponível</td></tr>
+                <tr class="is-off"><td>Bolo de rolo com queijo</td><td>Em produção</td></tr>
+                <tr><td>Pistache</td><td>Disponível</td></tr>
+                <tr class="is-off"><td>Delícia de abacaxi</td><td>Em produção</td></tr>
+              </tbody>
+            </table>
+            <figcaption class="fig-cap">Trecho da planilha real publicada, lido em 08/12/2026.</figcaption>
+          </figure>
+          <span class="howto-arrow" aria-hidden="true">→</span>
+          <figure class="howto-step" data-reveal>
+            <p class="howto-n"><span>02</span>O site mostra o que está disponível</p>
+            <div class="phone phone-sm"><img src="assets/projetos/severos-estoque.jpg" alt="Sabor Bolo de rolo com queijo no site, com o aviso Em produção, volta em breve" loading="lazy" width="646" height="760"></div>
+            <figcaption class="fig-cap">Sabor marcado como “Em produção” na planilha.</figcaption>
+          </figure>
+          <span class="howto-arrow" aria-hidden="true">→</span>
+          <figure class="howto-step" data-reveal>
+            <p class="howto-n"><span>03</span>A cliente monta a sacola</p>
+            <div class="phone phone-sm"><img src="assets/projetos/severos-sacola.jpg" alt="Sacola do site com Biscoff e Pistache e o formulário de entrega" loading="lazy" width="646" height="1100"></div>
+            <figcaption class="fig-cap">Sabores, endereço, cidade e pagamento. O pedido sai pronto para o WhatsApp da loja, com a taxa da cidade.</figcaption>
+          </figure>
+        </div>
+          </div>
+        </details>
+      </article>
+
+      <article class="indie indie-rev" id="projeto-andresa">
+        <div class="indie-stage">
+          <figure class="browser" data-mask>
+            <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>andresalimasobrancelhas.github.io</span></div>
+            <img src="assets/projetos/andresa-desktop.jpg" alt="Site da Andresa Lima no computador: o nome em letras grandes atrás da foto dela e o botão Agendar avaliação" loading="lazy" width="1600" height="1000">
+          </figure>
+          <figure class="phone phone-float" data-mask>
+            <img src="assets/projetos/andresa-mobile.jpg" alt="Site da Andresa Lima no celular, com a foto dela e o nome" loading="lazy" width="646" height="1398">
+          </figure>
+        </div>
+        <div class="indie-body" data-reveal>
+          <div class="indie-head">
+            <p class="mono">Freelance · 2026 · <span class="status">prévia em aprovação</span></p>
+            <h3 class="proj-title">Andresa Lima</h3>
+          </div>
+          <dl class="item-facts">
+            <div><dt>Contexto</dt><dd>Micropigmentação em Olinda, divulgada por uma página de links feita no Canva.</dd></div>
+            <div><dt>Minha contribuição</dt><dd>Estrutura e construção de um site próprio com Claude Code.</dd></div>
+            <div><dt>Entrega</dt><dd>Procedimentos, resultados reais e agendamento pelo WhatsApp num só lugar.</dd></div>
+          </dl>
+          <a class="link-arrow" href="https://andresalimasobrancelhas.github.io/" target="_blank" rel="noopener">andresalimasobrancelhas.github.io <span aria-hidden="true">↗</span></a>
+        </div>
+        <details class="more more-wide">
+          <summary><span>Ver detalhes do projeto</span><i aria-hidden="true"></i></summary>
+          <div class="more-body">
+<dl class="psf">
+            <div><dt>Ponto de partida</dt><dd>A Andresa divulgava o trabalho com uma página de links feita no Canva.</dd></div>
+            <div><dt>Solução</dt><dd>Um site próprio que apresenta os procedimentos, mostra resultados reais e leva a cliente direto ao agendamento.</dd></div>
+          </dl>
+<ul class="features">
+            <li><b>Agendamento pelo WhatsApp</b>A cliente escolhe o procedimento e agenda a avaliação. A resposta chega pelo WhatsApp.</li>
+            <li><b>Resultados reais</b>Galeria de antes e depois com fotos de clientes publicadas no Instagram dela, sem filtro.</li>
+            <li><b>Pronta para a busca local</b>Dados estruturados de salão de beleza em Olinda, com dias e horário de atendimento.</li>
+          </ul>
+<p class="tags">Claude Code · HTML · CSS · JavaScript · GitHub Pages</p>
+          </div>
+        </details>
+      </article>
+
+      <p class="sub-label" data-reveal>Cases de produto e operações · Yavendió!, 2026</p>
+
+      <article class="item" id="caso-vitrine">
+        <div class="item-main" data-reveal>
+          <span class="item-n">01</span>
+          <div class="item-text">
+            <p class="mono item-kicker">Discovery e protótipo · Chik Bijux</p>
+            <h3 class="item-title">Organização de catálogo e evolução da vitrine.</h3>
+            <dl class="item-facts">
+              <div><dt>Contexto</dt><dd>919 produtos em 13 categorias que se repetiam, sem um link único para divulgar.</dd></div>
+              <div><dt>Minha contribuição</dt><dd>Mapeamento do catálogo, proposta de 6 categorias principais e protótipo no celular.</dd></div>
+              <div><dt>Resultado</dt><dd>A proposta virou a vitrine por categorias da plataforma, no ar na Chik Bijux.</dd></div>
+            </dl>
+            
+          </div>
+          <div class="item-visual"><figure class="item-img"><img src="assets/projetos/chik-bijux.jpg" alt="Vitrine por categorias da loja Chik Bijux, no ar" loading="lazy" width="1600" height="1000"></figure></div>
+        </div>
+        <details class="more ">
+          <summary><span>Ver estudo de caso</span><i aria-hidden="true"></i></summary>
+          <div class="more-body">
+<div class="case-visual cv-catalog">
           <figure class="cmp" data-reveal aria-label="Comparação entre as categorias de hoje e a proposta">
             <div class="cmp-col cmp-before">
               <p class="cmp-head"><b>Hoje</b><span>13 categorias soltas</span></p>
@@ -305,32 +392,41 @@
             <figcaption class="fig-cap">Fig. 02 · Protótipo no celular. Nome e fotos anonimizados.</figcaption>
           </figure>
         </div>
-
-        <ol class="steps" data-reveal>
+<ol class="steps" data-reveal>
           <li><span>Problema</span><p>919 produtos espalhados em 13 categorias que se repetiam. A cliente não achava o que procurava, e a loja não tinha um link único para divulgar.</p></li>
           <li><span>Investigação</span><p>Mapeei categorias, nomes e tamanhos, e como a loja divulgava os links no dia a dia.</p></li>
           <li><span>Decisão</span><p>6 categorias principais com subcategorias, um padrão de nomes e um link único para as redes.</p></li>
           <li><span>Execução</span><p>Protótipo interativo no celular comparando Hoje x Proposta, para o time de produto ver a ideia funcionando.</p></li>
           <li class="is-result"><span>Resultado</span><p>A proposta virou a vitrine por categorias da plataforma, hoje no ar na Chik Bijux.</p></li>
         </ol>
-
-        <figure class="case-fig" data-mask>
+<figure class="case-fig" data-mask>
           <img src="assets/projetos/chik-bijux.jpg" alt="Vitrine por categorias da loja Chik Bijux, no ar" loading="lazy" width="1600" height="1000">
           <figcaption class="fig-cap">Fig. 03 · Resultado: a vitrine por categorias no ar, na loja Chik Bijux.</figcaption>
         </figure>
+            <p class="more-links"><a href="https://store.yavendio.com/br/chik-bijux" target="_blank" rel="noopener">ver a loja ↗</a> <a href="public/prototipo/catalogo.html" target="_blank" rel="noopener">ver protótipo ↗</a></p>
+          </div>
+        </details>
       </article>
 
-      <!-- Caso 2 -->
-      <article class="case" id="caso-criterio">
-        <div class="case-head" data-reveal>
-          <span class="case-num">02</span>
-          <div>
-            <p class="mono">Priorização · Brasil e Peru</p>
-            <h3 class="case-title">Critério “motor x configuração”: nem todo bug é bug.</h3>
+      <article class="item" id="caso-criterio">
+        <div class="item-main" data-reveal>
+          <span class="item-n">02</span>
+          <div class="item-text">
+            <p class="mono item-kicker">Investigação e priorização · Brasil e Peru</p>
+            <h3 class="item-title">Motor x configuração: nem todo bug é bug.</h3>
+            <dl class="item-facts">
+              <div><dt>Contexto</dt><dd>Casos chegavam à engenharia como “bug”, mas parte era ajuste de configuração da loja.</dd></div>
+              <div><dt>Minha contribuição</dt><dd>Critério para classificar cada caso antes de escalar; 8 ajustes de agente em 7 lojas.</dd></div>
+              <div><dt>Resultado</dt><dd>3 encaminhamentos desnecessários à engenharia evitados.</dd></div>
+            </dl>
+            
           </div>
+          <div class="item-visual"><div class="item-stat"><span class="r-num">3</span><span class="item-stat-cap">encaminhamentos evitados</span></div></div>
         </div>
-
-        <div class="case-split">
+        <details class="more ">
+          <summary><span>Ver estudo de caso</span><i aria-hidden="true"></i></summary>
+          <div class="more-body">
+<div class="case-split">
           <figure class="fork" data-reveal aria-label="Como o critério separa os casos">
             <p class="fork-in"><span class="mono">entrada</span>Caso chega como “bug”</p>
             <p class="fork-q"><span class="mono">diagnóstico</span>A falha está no motor da plataforma ou na configuração da loja?</p>
@@ -357,20 +453,29 @@
             <li class="is-result"><span>Resultado</span><p>3 tickets que não eram bug saíram da fila da engenharia, liberando o time para os bugs reais.</p></li>
           </ol>
         </div>
+          </div>
+        </details>
       </article>
 
-      <!-- Caso 3 -->
-      <article class="case" id="caso-conta">
-        <div class="case-head" data-reveal>
-          <span class="case-num">03</span>
-          <div>
-            <p class="mono">Execução com engenharia · conta em risco de cancelamento</p>
-            <h3 class="case-title">Uma conta estratégica: 29 casos organizados e 13 tickets em produção em 12 dias.</h3>
-            <p class="case-lede">Minha atuação: reunir os problemas da loja, transformar em tickets priorizados para a engenharia e acompanhar cada um até a produção.</p>
+      <article class="item" id="caso-conta">
+        <div class="item-main" data-reveal>
+          <span class="item-n">03</span>
+          <div class="item-text">
+            <p class="mono item-kicker">Execução com engenharia · conta em risco de cancelamento</p>
+            <h3 class="item-title">Uma conta estratégica: 29 casos organizados e 13 tickets em produção em 12 dias.</h3>
+            <dl class="item-facts">
+              <div><dt>Contexto</dt><dd>Loja estratégica em risco de cancelamento, com vários problemas abertos ao mesmo tempo.</dd></div>
+              <div><dt>Minha contribuição</dt><dd>Reuni 29 casos, transformei em 15 tickets e acompanhei cada um com o time técnico.</dd></div>
+              <div><dt>Resultado</dt><dd>13 dos 15 tickets em produção em 12 dias.</dd></div>
+            </dl>
+            
           </div>
+          <div class="item-visual"><div class="item-stat item-seq"><span class="r-num">29</span><i>→</i><span class="r-num">15</span><i>→</i><span class="r-num r-hl">13</span><span class="item-stat-cap">casos → tickets → em produção · 12 dias</span></div></div>
         </div>
-
-        <div class="case-split">
+        <details class="more ">
+          <summary><span>Ver estudo de caso</span><i aria-hidden="true"></i></summary>
+          <div class="more-body">
+<div class="case-split">
           <figure class="tline" data-reveal aria-label="Linha do tempo do caso: 29 casos, 15 tickets, 13 em produção em 12 dias">
             <ol>
               <li>
@@ -406,171 +511,109 @@
             <li class="is-result"><span>Resultado</span><p>13 dos 15 tickets em produção em 12 dias.</p></li>
           </ol>
         </div>
-
-        <blockquote class="case-quote" data-reveal>
+<blockquote class="case-quote" data-reveal>
           <p>“…protected strategic accounts that were at high risk of churning.”</p>
           <cite>Marcelo Gonzalez Coelho, gestor direto</cite>
         </blockquote>
-      </article>
-    </section>
-
-    <!-- ============ PROJETOS ============ -->
-    <section class="work" id="projetos" aria-labelledby="work-title">
-      <header class="sec-head">
-        <span class="sec-num">04</span>
-        <h2 id="work-title" class="sec-title">Projetos <em>selecionados.</em></h2>
-        <p class="sec-note">Primeiro, os sites que construí como freelance. Depois, projetos de produto dentro da Yavendió!.</p>
-      </header>
-
-      <p class="sub-label" data-reveal>Projetos independentes</p>
-
-      <!-- Severo's -->
-      <article class="indie" id="projeto-severos">
-        <div class="indie-stage">
-          <figure class="browser" data-mask>
-            <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>severosgourmet.github.io</span></div>
-            <img src="assets/projetos/severos-desktop.jpg" alt="Site do Severo's Gourmet no computador: abertura com o gelato e o botão Pedir no WhatsApp" loading="lazy" width="1600" height="1000">
-          </figure>
-          <figure class="phone phone-float" data-mask>
-            <img src="assets/projetos/severos-cardapio.jpg" alt="Site do Severo's Gourmet no celular: cardápio com os sabores e a marcação de disponível" loading="lazy" width="646" height="1398">
-          </figure>
-        </div>
-
-        <div class="indie-body" data-reveal>
-          <div class="indie-head">
-            <p class="mono">Freelance · 2026 · <span class="status status-on">no ar</span></p>
-            <h3 class="proj-title">Severo's Gourmet</h3>
-            <p class="indie-lede">Gelateria artesanal de Paulista e Olinda.</p>
           </div>
-          <dl class="psf">
-            <div><dt>Ponto de partida</dt><dd>A loja vende pelo WhatsApp, e os sabores disponíveis mudam conforme a produção. Defini a estrutura do site a partir desse jeito de vender.</dd></div>
-            <div><dt>Solução</dt><dd>Um site de uma página com cardápio, novidades da estação, eventos e uma sacola que monta o pedido completo.</dd></div>
-          </dl>
-          <ul class="features">
-            <li><b>Sacola de pedido</b>Vários sabores, endereço e pagamento. O pedido chega pronto no WhatsApp da loja, com a taxa de entrega da cidade.</li>
-            <li><b>Estoque no Google Planilhas</b>O dono marca cada sabor como Disponível ou Em produção pelo celular, e o site se atualiza sozinho.</li>
-            <li><b>Sem custo de hospedagem</b>Publicado no GitHub Pages.</li>
-          </ul>
-          <p class="tags">Claude Code · MCP · HTML · CSS · JavaScript · Google Planilhas · GitHub Pages</p>
-          <a class="link-arrow" href="https://severosgourmet.github.io/" target="_blank" rel="noopener">severosgourmet.github.io <span aria-hidden="true">↗</span></a>
-        </div>
-
-        <div class="howto" aria-label="Como a planilha, o site e a sacola se conectam">
-          <figure class="howto-step sheet" data-reveal>
-            <p class="howto-n"><span>01</span>O dono atualiza a planilha pelo celular</p>
-            <table>
-              <thead><tr><th scope="col">Sabor</th><th scope="col">Situação</th></tr></thead>
-              <tbody>
-                <tr><td>Biscoff</td><td>Disponível</td></tr>
-                <tr><td>Supermaltine</td><td>Disponível</td></tr>
-                <tr class="is-off"><td>Bolo de rolo com queijo</td><td>Em produção</td></tr>
-                <tr><td>Pistache</td><td>Disponível</td></tr>
-                <tr class="is-off"><td>Delícia de abacaxi</td><td>Em produção</td></tr>
-              </tbody>
-            </table>
-            <figcaption class="fig-cap">Trecho da planilha real publicada, lido em 08/12/2026.</figcaption>
-          </figure>
-          <span class="howto-arrow" aria-hidden="true">→</span>
-          <figure class="howto-step" data-reveal>
-            <p class="howto-n"><span>02</span>O site mostra o que está disponível</p>
-            <div class="phone phone-sm"><img src="assets/projetos/severos-estoque.jpg" alt="Sabor Bolo de rolo com queijo no site, com o aviso Em produção, volta em breve" loading="lazy" width="646" height="760"></div>
-            <figcaption class="fig-cap">Sabor marcado como “Em produção” na planilha.</figcaption>
-          </figure>
-          <span class="howto-arrow" aria-hidden="true">→</span>
-          <figure class="howto-step" data-reveal>
-            <p class="howto-n"><span>03</span>A cliente monta a sacola</p>
-            <div class="phone phone-sm"><img src="assets/projetos/severos-sacola.jpg" alt="Sacola do site com Biscoff e Pistache e o formulário de entrega" loading="lazy" width="646" height="1100"></div>
-            <figcaption class="fig-cap">Sabores, endereço, cidade e pagamento. O pedido sai pronto para o WhatsApp da loja, com a taxa da cidade.</figcaption>
-          </figure>
-        </div>
+        </details>
       </article>
 
-      <!-- Andresa Lima -->
-      <article class="indie indie-rev" id="projeto-andresa">
-        <div class="indie-stage">
-          <figure class="browser" data-mask>
-            <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>andresalimasobrancelhas.github.io</span></div>
-            <img src="assets/projetos/andresa-desktop.jpg" alt="Site da Andresa Lima no computador: o nome em letras grandes atrás da foto dela e o botão Agendar avaliação" loading="lazy" width="1600" height="1000">
-          </figure>
-          <figure class="phone phone-float" data-mask>
-            <img src="assets/projetos/andresa-mobile.jpg" alt="Site da Andresa Lima no celular, com a foto dela e o nome" loading="lazy" width="646" height="1398">
-          </figure>
-        </div>
+      <p class="sub-label" data-reveal>Projetos com IA · Yavendió!, 2026</p>
 
-        <div class="indie-body" data-reveal>
-          <div class="indie-head">
-            <p class="mono">Freelance · 2026 · <span class="status">prévia em aprovação</span></p>
-            <h3 class="proj-title">Andresa Lima</h3>
-            <p class="indie-lede">Micropigmentação de sobrancelhas e lábios, em Olinda.</p>
+      <article class="item" id="projeto-aicade">
+        <div class="item-main" data-reveal>
+          <span class="item-n">04</span>
+          <div class="item-text">
+            <p class="mono item-kicker">Owner · multiagente</p>
+            <h3 class="item-title">AI-CADE</h3>
+            <dl class="item-facts">
+              <div><dt>Contexto</dt><dd>Falhas de comportamento dos vendedores de IA precisavam de investigação caso a caso.</dd></div>
+              <div><dt>Minha contribuição</dt><dd>Criei um agente multiagente que investiga 5 camadas do caso.</dd></div>
+              <div><dt>Resultado</dt><dd>Causa raiz com evidência e a indicação de escalar ou não.</dd></div>
+            </dl>
+            <a class="link-arrow" href="assets/ai-cade-demo.mp4" target="_blank" rel="noopener">ver demo em vídeo <span aria-hidden="true">↗</span></a>
           </div>
-          <dl class="psf">
-            <div><dt>Ponto de partida</dt><dd>A Andresa divulgava o trabalho com uma página de links feita no Canva.</dd></div>
-            <div><dt>Solução</dt><dd>Um site próprio que apresenta os procedimentos, mostra resultados reais e leva a cliente direto ao agendamento.</dd></div>
-          </dl>
-          <ul class="features">
-            <li><b>Agendamento pelo WhatsApp</b>A cliente escolhe o procedimento e agenda a avaliação. A resposta chega pelo WhatsApp.</li>
-            <li><b>Resultados reais</b>Galeria de antes e depois com fotos de clientes publicadas no Instagram dela, sem filtro.</li>
-            <li><b>Pronta para a busca local</b>Dados estruturados de salão de beleza em Olinda, com dias e horário de atendimento.</li>
-          </ul>
-          <p class="tags">Claude Code · HTML · CSS · JavaScript · GitHub Pages</p>
-          <a class="link-arrow" href="https://andresalimasobrancelhas.github.io/" target="_blank" rel="noopener">andresalimasobrancelhas.github.io <span aria-hidden="true">↗</span></a>
+          <div class="item-visual"><figure class="item-img"><img src="assets/projetos/ai-cade.jpg" alt="AI-CADE mostrando o diagnóstico de um caso em 5 camadas" loading="lazy" width="1600" height="1000"></figure></div>
         </div>
+        <details class="more ">
+          <summary><span>Ver detalhes</span><i aria-hidden="true"></i></summary>
+          <div class="more-body">
+            <p class="proj-text">Um caso em que a IA “respondeu errado” passa por vários agentes que investigam <mark>5 camadas</mark> e devolvem a causa raiz com evidência e a indicação de escalar ou não.</p>
+            <p class="tags">Claude · Multiagente · Prompt engineering</p>
+          </div>
+        </details>
       </article>
 
-      <p class="sub-label" data-reveal>Na Yavendió!</p>
+      <article class="item" id="projeto-venda">
+        <div class="item-main" data-reveal>
+          <span class="item-n">05</span>
+          <div class="item-text">
+            <p class="mono item-kicker">Integridade de métrica</p>
+            <h3 class="item-title">A venda da IA que não era.</h3>
+            <dl class="item-facts">
+              <div><dt>Contexto</dt><dd>Um relatório para a loja ia dizer que a IA tinha vendido R$ 33 mil.</dd></div>
+              <div><dt>Minha contribuição</dt><dd>Cruzei cada pedido com a conversa de origem antes do envio.</dd></div>
+              <div><dt>Resultado</dt><dd>63 de 64 pedidos tinham nascido com a IA pausada. O número errado não saiu.</dd></div>
+            </dl>
+            
+          </div>
+          <div class="item-visual"><figure class="item-img"><img src="assets/projetos/metrica.jpg" alt="64 pedidos, sendo 63 com a IA pausada" loading="lazy" width="1600" height="1000"></figure></div>
+        </div>
+        <details class="more ">
+          <summary><span>Ver detalhes</span><i aria-hidden="true"></i></summary>
+          <div class="more-body">
+            <p class="proj-text">Antes de um relatório dizer que a IA tinha vendido R$ 33 mil, cruzei cada pedido com a conversa de origem: <mark>63 de 64</mark> tinham nascido com a IA pausada. O número errado não saiu.</p>
+            <p class="tags">Análise de dados · Loja não identificada</p>
+          </div>
+        </details>
+      </article>
 
-      <div class="proj-row">
-        <article class="proj proj-sm" id="projeto-aicade" data-reveal>
-          <figure class="proj-fig"><img src="assets/projetos/ai-cade.jpg" alt="AI-CADE mostrando o diagnóstico de um caso em 5 camadas" loading="lazy" width="1600" height="1000"></figure>
-          <p class="mono">2026 · owner · multiagente</p>
-          <h3 class="proj-title">AI-CADE</h3>
-          <p class="proj-text">Um caso em que a IA “respondeu errado” passa por vários agentes que investigam <mark>5 camadas</mark> e devolvem a causa raiz com evidência e a indicação de escalar ou não.</p>
-          <p class="tags">Claude · Multiagente · Prompt engineering</p>
-          <a class="link-arrow" href="assets/ai-cade-demo.mp4" target="_blank" rel="noopener">ver demo em vídeo <span aria-hidden="true">↗</span></a>
-        </article>
-
-        <article class="proj proj-sm" data-reveal>
-          <figure class="proj-fig"><img src="assets/projetos/metrica.jpg" alt="64 pedidos, sendo 63 com a IA pausada" loading="lazy" width="1600" height="1000"></figure>
-          <p class="mono">2026 · integridade de métrica</p>
-          <h3 class="proj-title">A venda da IA que não era</h3>
-          <p class="proj-text">Antes de um relatório dizer que a IA tinha vendido R$ 33 mil, cruzei cada pedido com a conversa de origem: <mark>63 de 64</mark> tinham nascido com a IA pausada. O número errado não saiu.</p>
-          <p class="tags">Análise de dados · Loja não identificada</p>
-        </article>
-
-        <article class="proj proj-sm" data-reveal>
+      <details class="more more-wide more-tail">
+          <summary><span>Outros projetos de produto</span><i aria-hidden="true"></i></summary>
+          <div class="more-body">
+<div class="proj-row"><article class="proj proj-sm">
           <figure class="proj-fig"><img src="assets/projetos/pedido.jpg" alt="Comparação entre a mensagem de pedido atual e o protótipo agrupado com fotos" loading="lazy" width="1600" height="1000"></figure>
           <p class="mono">2026 · discovery</p>
           <h3 class="proj-title">Pedido com fotos</h3>
           <p class="proj-text">Lendo o código da loja, achei uma função de agrupar que já existia sem uso. No protótipo, um pedido de 14 peças caiu de <mark>773 para 323 caracteres</mark>, agrupado por estampa e com a foto de cada uma.</p>
           <p class="tags">Discovery · Leitura de código · Protótipo</p>
-        </article>
-
-        <article class="proj proj-sm" data-reveal>
+        </article><article class="proj proj-sm">
           <figure class="proj-fig"><img src="assets/projetos/venda.jpg" alt="Mensagem de parabéns pela primeira venda no grupo de WhatsApp da loja" loading="lazy" width="1600" height="1000"></figure>
           <p class="mono">2026 · adoção</p>
           <h3 class="proj-title">Celebração da primeira venda</h3>
           <p class="proj-text">Quando a loja faz a primeira venda pela IA, recebe no WhatsApp uma mensagem de parabéns com o que vendeu e um raio-x feito só com dados da conversa. Implementada com <mark>56 testes</mark> e enviada para aprovação.</p>
           <p class="tags">Python · Metabase · WhatsApp</p>
-        </article>
-      </div>
+        </article></div>
+          </div>
+        </details>
     </section>
 
-    <!-- ============ MÉTODO ============ -->
+    <!-- ============ 5. SOBRE, MÉTODO E FERRAMENTAS ============ -->
     <section class="method" id="metodo" aria-labelledby="method-title">
       <header class="sec-head">
-        <span class="sec-num">05</span>
-        <h2 id="method-title" class="sec-title">Um problema, vários agentes. <em>A decisão é minha.</em></h2>
-        <p class="sec-note">Agentes e ferramentas aceleram a investigação e a execução. A análise, as decisões e a validação ficam comigo.</p>
+        <span class="sec-num">04</span>
+        <h2 id="method-title" class="sec-title">Como trabalho. <em>A decisão é minha.</em></h2>
+        <p class="sec-note">Venho de quase cinco anos com clientes e entrei em tecnologia pela operação. Agentes de IA aceleram o processo; a análise e as decisões ficam comigo.</p>
       </header>
 
-      <ol class="rail" aria-label="Fluxo de trabalho com IA">
-        <li class="rail-step" data-reveal>
+      <ol class="steps3" data-reveal>
+        <li><span class="mono">01</span><h3>Investigar</h3><p>Entender o problema e reunir evidências antes de afirmar.</p></li>
+        <li class="is-me"><span class="mono">02</span><h3>Decidir</h3><p>Identificar a causa e definir a solução: configuração, bug ou melhoria.</p></li>
+        <li><span class="mono">03</span><h3>Executar e validar</h3><p>Implementar, acompanhar com o time e testar até funcionar.</p></li>
+      </ol>
+
+      <details class="more more-dark">
+          <summary><span>Ver o fluxo completo com agentes</span><i aria-hidden="true"></i></summary>
+          <div class="more-body">
+<ol class="rail" aria-label="Fluxo de trabalho com IA">
+        <li class="rail-step">
           <span class="rail-n">01</span>
           <h3>Problema</h3>
           <p>Transformo o relato do cliente numa pergunta clara.</p>
           <p class="rail-who"><span class="who-me">eu</span></p>
         </li>
-        <li class="rail-step" data-reveal>
+        <li class="rail-step">
           <span class="rail-n">02</span>
           <h3>Investigação</h3>
           <p>Defino o que verificar. Os agentes leem a configuração, as conversas e os painéis.</p>
@@ -581,7 +624,7 @@
             <li><i class="logo" style="--src:url('https://cdn.simpleicons.org/googlechrome')" aria-hidden="true"></i>Navegador</li>
           </ul>
         </li>
-        <li class="rail-step" data-reveal>
+        <li class="rail-step">
           <span class="rail-n">03</span>
           <h3>Evidências</h3>
           <p>Confiro os dados antes de afirmar. Uma evidência não é um padrão.</p>
@@ -589,13 +632,13 @@
             <li><i class="logo" style="--src:url('assets/logos/metabase.svg')" aria-hidden="true"></i>Metabase</li>
           </ul>
         </li>
-        <li class="rail-step rail-human" data-reveal>
+        <li class="rail-step rail-human">
           <span class="rail-n">04</span>
           <h3>Decisão humana</h3>
           <p>Classifico o caso: configuração, bug pontual, bug massivo ou não é erro. Nenhum agente decide por mim.</p>
           <p class="rail-who"><span class="who-me">só eu</span></p>
         </li>
-        <li class="rail-step" data-reveal>
+        <li class="rail-step">
           <span class="rail-n">05</span>
           <h3>Execução</h3>
           <p>Ajuste na loja só com o meu OK, ticket com contexto e mensagem sempre como rascunho primeiro.</p>
@@ -606,75 +649,49 @@
             <li><i class="logo" style="--src:url('https://cdn.simpleicons.org/gmail')" aria-hidden="true"></i>Gmail e Agenda</li>
           </ul>
         </li>
-        <li class="rail-step" data-reveal>
+        <li class="rail-step">
           <span class="rail-n">06</span>
           <h3>Validação</h3>
           <p>Testo o ajuste publicado e acompanho o ticket até a produção.</p>
           <p class="rail-who"><span class="who-me">eu</span></p>
         </li>
       </ol>
+          </div>
+        </details>
 
-      <!-- Ferramentas por contexto de uso -->
-      <div class="kit">
-        <header class="kit-head" data-reveal>
-          <h3 class="kit-title">Ferramentas, por contexto de uso</h3>
-          <p>Separadas por onde usei cada uma, para não colocar tudo no mesmo nível.</p>
-        </header>
+      <div class="tools" data-reveal>
+        <div class="tool-group"><h3 class="h-small">IA e automação</h3><p>
+          <span><i class="logo" style="--src:url('assets/logos/claude.svg')" aria-hidden="true"></i>Claude Code + MCP</span><span><i class="logo" style="--src:url('assets/logos/openai.svg')" aria-hidden="true"></i>ChatGPT</span><span><i class="logo" style="--src:url('https://cdn.simpleicons.org/googlegemini')" aria-hidden="true"></i>Gemini</span><span><i class="logo" style="--src:url('https://cdn.simpleicons.org/notebooklm')" aria-hidden="true"></i>NotebookLM</span><span><i class="logo" style="--src:url('assets/logos/botpress.svg')" aria-hidden="true"></i>Botpress</span><span><i class="logo" style="--src:url('assets/logos/grok.svg')" aria-hidden="true"></i>Grok Bot</span></p></div>
+        <div class="tool-group"><h3 class="h-small">Produto e dados</h3><p>
+          <span><i class="logo" style="--src:url('assets/logos/metabase.svg')" aria-hidden="true"></i>Metabase</span><span><i class="logo" style="--src:url('assets/logos/linear.svg')" aria-hidden="true"></i>Linear</span><span><i class="logo" style="--src:url('assets/logos/notion.svg')" aria-hidden="true"></i>Notion</span><span><i class="logo" style="--src:url('assets/logos/googlesheets.svg')" aria-hidden="true"></i>Google Sheets</span></p></div>
+        <div class="tool-group"><h3 class="h-small">Sites e protótipos</h3><p>
+          <span><i class="logo" style="--src:url('assets/logos/html5.svg')" aria-hidden="true"></i>HTML · CSS · JavaScript</span><span><i class="logo" style="--src:url('assets/logos/github.svg')" aria-hidden="true"></i>Git · GitHub Pages</span></p></div>
+        <div class="tool-group"><h3 class="h-small">Atendimento e operação</h3><p>
+          <span><i class="logo" style="--src:url('assets/logos/yavendio.svg')" aria-hidden="true"></i>Conector Yavendió!</span><span><i class="logo" style="--src:url('assets/logos/slack.svg')" aria-hidden="true"></i>Slack</span><span><i class="logo" style="--src:url('assets/logos/whatsapp.svg')" aria-hidden="true"></i>WhatsApp Business</span><span><i class="logo" style="--src:url('assets/logos/anydesk.svg')" aria-hidden="true"></i>AnyDesk</span></p></div>
+      </div>
 
-        <div class="ctx-grid">
-          <section class="ctx" data-reveal aria-labelledby="ctx-pro">
-            <h4 id="ctx-pro" class="ctx-title"><span class="mono">01</span>Uso profissional</h4>
-            <p class="ctx-where">No dia a dia das empresas em que trabalhei</p>
-            <ul class="ctx-list">
-              <li><i class="logo" style="--src:url('assets/logos/claude.svg')" aria-hidden="true"></i><b>Claude Code + MCP</b><span>investigação e automações ligadas às ferramentas do time</span></li>
-              <li><i class="logo" style="--src:url('assets/logos/yavendio.svg')" aria-hidden="true"></i><b>Conector Yavendió!</b><span>leitura e ajuste da configuração do vendedor IA</span></li>
-              <li><i class="logo" style="--src:url('assets/logos/metabase.svg')" aria-hidden="true"></i><b>Metabase</b><span>dados e evidências antes de concluir</span></li>
-              <li><i class="logo" style="--src:url('assets/logos/linear.svg')" aria-hidden="true"></i><b>Linear</b><span>tickets com Produto e Engenharia</span></li>
-              <li><i class="logo" style="--src:url('assets/logos/slack.svg')" aria-hidden="true"></i><b>Slack</b><span>casos com o time, sempre como rascunho primeiro</span></li>
-            </ul>
-            <p class="ctx-also">Também: Notion · Google Sheets · WhatsApp Business · AnyDesk</p>
-          </section>
-
-          <section class="ctx" data-reveal aria-labelledby="ctx-indie">
-            <h4 id="ctx-indie" class="ctx-title"><span class="mono">02</span>Projetos independentes</h4>
-            <p class="ctx-where">Sites do Severo's Gourmet e da Andresa Lima</p>
-            <ul class="ctx-list">
-              <li><i class="logo" style="--src:url('assets/logos/claude.svg')" aria-hidden="true"></i><b>Claude Code</b><span>construção dos dois sites</span></li>
-              <li><i class="logo" style="--src:url('assets/logos/html5.svg')" aria-hidden="true"></i><b>HTML · CSS · JavaScript</b><span>páginas, sacola de pedido e agendamento</span></li>
-              <li><i class="logo" style="--src:url('assets/logos/googlesheets.svg')" aria-hidden="true"></i><b>Google Planilhas</b><span>estoque do Severo's, atualizado pelo celular</span></li>
-              <li><i class="logo" style="--src:url('assets/logos/github.svg')" aria-hidden="true"></i><b>Git · GitHub Pages</b><span>versões e publicação sem custo de hospedagem</span></li>
-            </ul>
-          </section>
-
-          <section class="ctx" data-reveal aria-labelledby="ctx-lab">
-            <h4 id="ctx-lab" class="ctx-title"><span class="mono">03</span>Experimentos e automações</h4>
-            <p class="ctx-where">Skills que criei e IAs que exploro</p>
-            <ul class="ctx-list ctx-skills">
+      <details class="more more-dark">
+          <summary><span>Skills que criei para o Claude</span><i aria-hidden="true"></i></summary>
+          <div class="more-body">
+<ul class="ctx-list ctx-skills">
               <li><i class="logo" style="--src:url('https://cdn.simpleicons.org/modelcontextprotocol')" aria-hidden="true"></i><b>Community Manager BR</b><span>skill · posts, calendário e campanhas da Comunidade Yavendió! Brasil</span></li>
               <li><i class="logo" style="--src:url('https://cdn.simpleicons.org/modelcontextprotocol')" aria-hidden="true"></i><b>Catálogo em PDF</b><span>skill · catálogo com a marca da loja e “Pedir no WhatsApp” em cada peça</span></li>
               <li><i class="logo" style="--src:url('https://cdn.simpleicons.org/modelcontextprotocol')" aria-hidden="true"></i><b>Gasto mensal com WhatsApp</b><span>skill · média de gasto da loja por mês e por categoria</span></li>
             </ul>
-            <p class="ctx-also ctx-ais">
-              <span><i class="logo" style="--src:url('assets/logos/openai.svg')" aria-hidden="true"></i>ChatGPT</span>
-              <span><i class="logo" style="--src:url('https://cdn.simpleicons.org/googlegemini')" aria-hidden="true"></i>Gemini</span>
-              <span><i class="logo" style="--src:url('https://cdn.simpleicons.org/notebooklm')" aria-hidden="true"></i>NotebookLM</span>
-              <span><i class="logo" style="--src:url('assets/logos/botpress.svg')" aria-hidden="true"></i>Botpress</span>
-              <span><i class="logo" style="--src:url('assets/logos/grok.svg')" aria-hidden="true"></i>Grok Bot</span>
-            </p>
-          </section>
-        </div>
-      </div>
+          </div>
+        </details>
     </section>
 
-    <!-- ============ RECOMENDAÇÕES ============ -->
+    <!-- ============ 6. RECOMENDAÇÕES ============ -->
     <section class="quotes" id="recomendacoes" aria-labelledby="quotes-title">
       <header class="sec-head">
-        <span class="sec-num">06</span>
-        <h2 id="quotes-title" class="sec-title">O que dizem <em>sobre o trabalho.</em></h2>
-        <p class="sec-note">Do LinkedIn e de grupos de atendimento, no idioma original.</p>
+        <span class="sec-num">05</span>
+        <h2 id="quotes-title" class="sec-title">Recomendações <em>e contato.</em></h2>
+        <p class="sec-note">Trechos no idioma original: liderança, colega e cliente.</p>
       </header>
 
-      <figure class="q-big" data-reveal>
+      <div class="q3">
+        <div class="q3-item q3-lead" data-reveal><span class="q3-tag">Liderança</span><figure class="q-big">
         <blockquote lang="en">
           <p>“She has a rare sense of ownership. She followed every critical ticket from start to finish, pushed the tech team with hard data, and protected strategic accounts that were at high risk of churning.”</p>
         </blockquote>
@@ -682,48 +699,44 @@
           <img src="assets/recomendacoes/marcelo-gonzalez-coelho.jpg" alt="" width="56" height="56" loading="lazy">
           <span><b>Marcelo Gonzalez Coelho</b>Gestor direto na Yavendió! Brasil · ex-Mercado Pago, ex-Safra</span>
         </figcaption>
-      </figure>
-
-      <div class="q-group">
-        <p class="q-label mono">Quem trabalhou comigo<span>Recomendações no LinkedIn</span></p>
-        <div class="q-row">
-          <figure class="q" data-reveal>
-            <blockquote lang="en"><p>“Milena is very proactive, a fast learner, receptive to feedback and very very tech savvy. Would work with her again 🙂”</p></blockquote>
-            <figcaption>
-              <img src="assets/recomendacoes/david-tafur-vasquez.jpg" alt="" width="40" height="40" loading="lazy">
-              <span><b>David Tafur Vasquez</b>CEO, Yavendió!</span>
-            </figcaption>
-          </figure>
-          <figure class="q" data-reveal>
+      </figure></div>
+        <div class="q3-item" data-reveal><span class="q3-tag">Colega de equipe</span><figure class="q">
             <blockquote lang="es"><p>“Trabajar con ella significa que el idioma no es una barrera de comunicación…”</p></blockquote>
             <figcaption>
               <img src="assets/recomendacoes/maria-claudia-leon-gamarra.jpg" alt="" width="40" height="40" loading="lazy">
               <span><b>María Claudia León Gamarra</b>Mesma equipe, Yavendió!</span>
             </figcaption>
-          </figure>
-          <a class="link-arrow q-more" href="https://www.linkedin.com/in/milena-valen%C3%A7a/details/recommendations/" target="_blank" rel="noopener">Ler todas no LinkedIn <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-
-      <div class="q-group">
-        <p class="q-label mono">Clientes que atendi<span>Mensagens no grupo de atendimento</span></p>
-        <div class="q-row">
-          <figure class="q" data-reveal>
+          </figure></div>
+        <div class="q3-item" data-reveal><span class="q3-tag">Cliente</span><figure class="q">
             <blockquote><p>“…está constantemente buscando inovar e trazer melhorias para dentro da minha empresa.”</p></blockquote>
             <figcaption>
               <img class="q-logo" src="assets/recomendacoes/silvana-valle-joias.png" alt="" width="40" height="40" loading="lazy">
               <span><b>Silvana Valle</b><a href="https://www.silvanavallejoias.com.br/" target="_blank" rel="noopener">Silvana Valle Joias ↗</a></span>
             </figcaption>
-          </figure>
-          <figure class="q" data-reveal>
+          </figure></div>
+      </div>
+
+      <div class="q3-foot">
+        <a class="link-arrow" href="https://www.linkedin.com/in/milena-valen%C3%A7a/details/recommendations/" target="_blank" rel="noopener">Ler todas no LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+      <details class="more more-wide">
+          <summary><span>Mais recomendações</span><i aria-hidden="true"></i></summary>
+          <div class="more-body">
+<div class="q-row"><figure class="q">
+            <blockquote lang="en"><p>“Milena is very proactive, a fast learner, receptive to feedback and very very tech savvy. Would work with her again 🙂”</p></blockquote>
+            <figcaption>
+              <img src="assets/recomendacoes/david-tafur-vasquez.jpg" alt="" width="40" height="40" loading="lazy">
+              <span><b>David Tafur Vasquez</b>CEO, Yavendió!</span>
+            </figcaption>
+          </figure><figure class="q">
             <blockquote><p>“Obrigado pelo maravilhoso suporte! Nota 10.”</p></blockquote>
             <figcaption>
               <img class="q-logo" src="assets/recomendacoes/gramado-e-voce.png" alt="" width="40" height="40" loading="lazy">
               <span><b>Maicon</b><a href="https://www.gramadoevoce.com/pt/" target="_blank" rel="noopener">Gramado e Você · locação por temporada ↗</a></span>
             </figcaption>
-          </figure>
-        </div>
-      </div>
+          </figure></div>
+          </div>
+        </details>
     </section>
 
     <!-- ============ CONTATO ============ -->
@@ -756,6 +769,6 @@
     <a href="#hero">Voltar ao topo ↑</a>
   </footer>
 
-  <script src="scripts.js?v=2026-12-09a"></script>
+  <script src="scripts.js?v=2026-12-10a"></script>
 </body>
 </html>
