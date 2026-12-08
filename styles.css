@@ -139,12 +139,13 @@ section > * { max-width: var(--max); margin-left: auto; margin-right: auto; }
   font-size: clamp(42px, 6vw, 92px);
   line-height: .98; letter-spacing: -.02em;
 }
-.sec-title em { color: var(--mineral); }
+.sec-title em { color: var(--accent); }
 .sec-note { color: var(--mineral); font-size: 14px; max-width: 46ch; }
 
 /* light sections */
 .exp, .cases, .work, .quotes { background: var(--paper); color: var(--ink); }
-.exp .sec-title em, .cases .sec-title em, .work .sec-title em, .quotes .sec-title em { color: var(--mineral-d); }
+/* no fundo claro, o mesmo verde um pouco mais profundo, para continuar legível */
+.exp .sec-title em, .cases .sec-title em, .work .sec-title em, .quotes .sec-title em { color: #7f8263; }
 .exp .sec-num, .cases .sec-num, .work .sec-num, .quotes .sec-num,
 .exp .sec-note, .cases .sec-note, .work .sec-note, .quotes .sec-note { color: var(--mineral-d); }
 
