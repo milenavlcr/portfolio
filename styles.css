@@ -400,9 +400,52 @@ mark { background: var(--accent); color: var(--ink); padding: 0 .15em; }
 .d-tools b { font-weight: 500; font-size: 14.5px; }
 .d-tools span { font-size: 13px; color: rgba(238, 236, 230, .6); font-weight: 300; }
 
-.stack { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-top: clamp(64px, 8vw, 112px); }
-.stack .h-small { color: var(--mineral); border-color: var(--line-d); }
-.stack p { font-size: 14.5px; color: rgba(238, 236, 230, .8); }
+.d-name { display: flex; align-items: center; gap: 8px; }
+.d-tools .d-wide { grid-column: 1 / -1; }
+.d-tools b { display: flex; align-items: center; gap: 8px; }
+
+/* logos monocromáticos: a forma vem do SVG, a cor vem do texto */
+.logo {
+  display: inline-block; flex: none; width: 18px; height: 18px;
+  background: currentColor;
+  -webkit-mask: var(--src) center / contain no-repeat;
+  mask: var(--src) center / contain no-repeat;
+  font-style: normal;
+}
+.logo + .logo { margin-left: -2px; }
+.logo-mono {
+  -webkit-mask: none; mask: none; background: none;
+  width: auto; min-width: 18px; height: 18px; padding: 0 4px;
+  border: 1px solid currentColor; border-radius: 4px;
+  font-family: var(--mono); font-size: 9.5px; line-height: 16px; text-align: center; letter-spacing: .02em;
+}
+
+.kit { margin-top: clamp(64px, 8vw, 112px); display: grid; gap: clamp(40px, 5vw, 64px); }
+.kit .h-small { color: var(--mineral); border-color: var(--line-d); }
+.kit-row { display: grid; grid-template-columns: 1fr 3fr; column-gap: 32px; }
+.kit-row > .h-small { border: 0; padding: 4px 0 0; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.chips li {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 10px 16px; border: 1px solid var(--line-d); border-radius: 999px;
+  font-size: 15px; font-weight: 500;
+}
+.chips .logo { color: var(--accent); }
+.chips small { font-weight: 300; font-size: 12.5px; color: var(--mineral); }
+
+.skills { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line-d); }
+.skills li { display: flex; flex-direction: column; gap: 10px; padding: 20px 24px 8px 0; }
+.skills li + li { padding-left: 24px; border-left: 1px solid var(--line-d); }
+.skills .mono { display: flex; align-items: center; gap: 8px; color: var(--accent); font-size: 10.5px; }
+.skills .logo { width: 14px; height: 14px; }
+.skills b { font-family: var(--serif); font-weight: 400; font-size: clamp(24px, 2vw, 30px); line-height: 1.05; }
+.skills p { font-size: 14px; color: rgba(238, 236, 230, .7); font-weight: 300; }
+
+.kit-text { grid-template-columns: 1fr 1fr 1fr 1fr; }
+.kit-text > div:first-child { grid-column: 2; }
+.kit-text .h-small { margin-bottom: 12px; }
+.kit-text p { font-size: 14.5px; color: rgba(238, 236, 230, .8); }
 
 /* ---------- RECOMENDAÇÕES ---------- */
 .q-big { margin: 0 0 clamp(56px, 7vw, 96px); padding-left: calc(25% + 8px); }
@@ -492,7 +535,6 @@ mark { background: var(--accent); color: var(--ink); padding: 0 .15em; }
   .steps .is-result { grid-column: 1 / -1; }
   .case-fig, .case-quote, .q-big { margin-left: 0; padding-left: 0; }
   .case-quote { padding-left: 24px; }
-  .stack { grid-template-columns: 1fr 1fr; }
 }
 
 @media (max-width: 900px) {
@@ -545,6 +587,11 @@ mark { background: var(--accent); color: var(--ink); padding: 0 .15em; }
   .proj-row, .q-row { grid-template-columns: 1fr; gap: 48px; }
   .q-group { grid-template-columns: 1fr; row-gap: 28px; }
   .method-grid { grid-template-columns: 1fr; }
+  .kit-row { grid-template-columns: 1fr; row-gap: 16px; }
+  .skills { grid-template-columns: 1fr; }
+  .skills li, .skills li + li { padding: 18px 0; border-left: 0; border-bottom: 1px solid var(--line-d); }
+  .kit-text { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .kit-text > div:first-child { grid-column: auto; }
   .contact-grid { grid-template-columns: 1fr; }
   .contact-main, .contact-main + .contact-main { padding: 24px 0; border-right: 0; border-bottom: 1px solid var(--line-d); }
   .contact-list { padding: 8px 0 0; }
@@ -562,6 +609,6 @@ mark { background: var(--accent); color: var(--ink); padding: 0 .15em; }
   .steps { grid-template-columns: 1fr; }
   .steps li, .steps li + li { padding: 14px 0 16px; }
   .d-tools { grid-template-columns: 1fr; }
-  .stack { grid-template-columns: 1fr; gap: 24px; }
+  .kit-text { grid-template-columns: 1fr; }
   .principle { grid-template-columns: 32px 1fr; }
 }

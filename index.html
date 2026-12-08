@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=2026-12-08b">
+  <link rel="stylesheet" href="styles.css?v=2026-12-08c">
 </head>
 
 <body>
@@ -373,24 +373,61 @@
         <figure class="diagram" data-reveal aria-label="Fluxo de trabalho com agentes de IA">
           <div class="d-node d-in"><span class="mono">entrada</span>Problema do cliente</div>
           <div class="d-line" aria-hidden="true"></div>
-          <div class="d-node d-core"><span class="mono">coordena</span>Claude Code<small>investiga, cruza as fontes e revisa a resposta</small></div>
+          <div class="d-node d-core"><span class="mono">coordena</span><span class="d-name"><i class="logo" style="--src:url('assets/logos/claude.svg')" aria-hidden="true"></i>Claude Code</span><small>investiga, cruza as fontes e revisa a resposta</small></div>
           <div class="d-branch" aria-hidden="true"></div>
           <ul class="d-tools">
-            <li><b>Conector Yavendió!</b><span>lê a configuração do vendedor IA da loja</span></li>
-            <li><b>Metabase</b><span>dados e evidência antes de concluir</span></li>
-            <li><b>Linear</b><span>tickets e escalonamento para produto</span></li>
-            <li><b>AI-CADE</b><span>diagnóstico da IA em 5 camadas</span></li>
+            <li><b><i class="logo" style="--src:url('assets/logos/yavendio.svg')" aria-hidden="true"></i>Conector Yavendió!</b><span>lê a configuração do vendedor IA da loja</span></li>
+            <li><b><i class="logo" style="--src:url('assets/logos/metabase.svg')" aria-hidden="true"></i>Metabase</b><span>dados e evidência antes de concluir</span></li>
+            <li><b><i class="logo" style="--src:url('assets/logos/linear.svg')" aria-hidden="true"></i>Linear</b><span>tickets e escalonamento para produto</span></li>
+            <li><b><i class="logo logo-mono" aria-hidden="true">AI</i>AI-CADE</b><span>diagnóstico da IA em 5 camadas</span></li>
+            <li><b><i class="logo" style="--src:url('assets/logos/slack.svg')" aria-hidden="true"></i>Slack</b><span>casos com o time, sempre como rascunho primeiro</span></li>
+            <li><b><i class="logo" style="--src:url('https://cdn.simpleicons.org/gmail')" aria-hidden="true"></i><i class="logo" style="--src:url('https://cdn.simpleicons.org/googlecalendar')" aria-hidden="true"></i>Gmail e Agenda</b><span>e-mails e reuniões com lojas e time</span></li>
+            <li class="d-wide"><b><i class="logo" style="--src:url('https://cdn.simpleicons.org/googlechrome')" aria-hidden="true"></i>Navegador (Chrome)</b><span>lê painéis e páginas quando não há conexão direta</span></li>
           </ul>
           <div class="d-line" aria-hidden="true"></div>
           <div class="d-node d-out"><span class="mono">saída</span>Solução, ticket ou ajuste, <em>com evidência</em></div>
         </figure>
       </div>
 
-      <div class="stack" data-reveal>
-        <div><h3 class="h-small">IA &amp; Automação</h3><p>Claude Code · MCP · Botpress · Grok Bot · Yavendió!</p></div>
-        <div><h3 class="h-small">Dados &amp; Produto</h3><p>Metabase · Linear · Notion · Google Sheets · Slack</p></div>
-        <div><h3 class="h-small">Suporte</h3><p>WhatsApp Business · AnyDesk</p></div>
-        <div><h3 class="h-small">Código</h3><p>HTML · CSS · JavaScript · Git · GitHub Pages</p></div>
+      <div class="kit" data-reveal>
+        <div class="kit-row">
+          <h3 class="h-small">IAs que uso</h3>
+          <ul class="chips">
+            <li><i class="logo" style="--src:url('assets/logos/claude.svg')" aria-hidden="true"></i>Claude <small>Claude Code · MCP</small></li>
+            <li><i class="logo logo-mono" aria-hidden="true">GPT</i>ChatGPT</li>
+            <li><i class="logo" style="--src:url('https://cdn.simpleicons.org/googlegemini')" aria-hidden="true"></i>Gemini</li>
+            <li><i class="logo" style="--src:url('https://cdn.simpleicons.org/notebooklm')" aria-hidden="true"></i>NotebookLM</li>
+            <li><i class="logo logo-mono" aria-hidden="true">B</i>Botpress</li>
+            <li><i class="logo logo-mono" aria-hidden="true">G</i>Grok Bot</li>
+          </ul>
+        </div>
+
+        <div class="kit-row">
+          <h3 class="h-small">Skills que criei para o Claude</h3>
+          <ul class="skills">
+            <li>
+              <span class="mono"><i class="logo" style="--src:url('https://cdn.simpleicons.org/modelcontextprotocol')" aria-hidden="true"></i>skill · comunidade</span>
+              <b>Community Manager BR</b>
+              <p>Planeja posts, calendário editorial e campanhas da Comunidade Yavendió! Brasil.</p>
+            </li>
+            <li>
+              <span class="mono"><i class="logo" style="--src:url('https://cdn.simpleicons.org/modelcontextprotocol')" aria-hidden="true"></i>skill · catálogo</span>
+              <b>Catálogo em PDF</b>
+              <p>Transforma o site ou o cadastro de uma loja num catálogo com a marca dela e um botão “Pedir no WhatsApp” em cada peça.</p>
+            </li>
+            <li>
+              <span class="mono"><i class="logo" style="--src:url('https://cdn.simpleicons.org/modelcontextprotocol')" aria-hidden="true"></i>skill · dados</span>
+              <b>Gasto mensal com WhatsApp</b>
+              <p>Calcula a média que a loja gasta por mês com mensagens do WhatsApp, por categoria, e projeta o mês.</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="kit-row kit-text">
+          <div><h3 class="h-small">Dados &amp; Produto</h3><p>Metabase · Linear · Notion · Google Sheets · Slack</p></div>
+          <div><h3 class="h-small">Suporte</h3><p>WhatsApp Business · AnyDesk</p></div>
+          <div><h3 class="h-small">Código</h3><p>HTML · CSS · JavaScript · Git · GitHub Pages</p></div>
+        </div>
       </div>
     </section>
 
