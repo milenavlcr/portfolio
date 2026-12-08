@@ -1,24 +1,59 @@
-const menuHamburguer = document.querySelector('.menu-hamburguer');
-const nav = document.querySelector('.navbar');
-const links = document.querySelectorAll('.navbar-links li a');
+document.documentElement.classList.add('js');
 
-let header = document.getElementById('header');
+const header = document.querySelector('.top');
+const nav = document.getElementById('nav');
+const menu = document.querySelector('.menu');
+const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-menuHamburguer.addEventListener('click', () => {
-  nav.classList.toggle('active');
-});
+/* Menu no celular */
+function setMenu(open) {
+  menu.setAttribute('aria-expanded', String(open));
+  nav.classList.toggle('is-open', open);
+  header.classList.toggle('menu-open', open);
+}
+menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') !== 'true'));
+nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
-links.forEach(item => {
-  item.addEventListener('click', () => {
-    nav.classList.toggle('active');
-  })
-})
+/* Cabeçalho com fundo depois do topo */
+const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 40);
+onScroll();
+window.addEventListener('scroll', onScroll, { passive: true });
 
-window.addEventListener('scroll', () => {
-  if (window.scrollY >= 200) {
-    header.style.background = '#191919'
-  } else {
-    header.style.background = 'transparent'
-  }
+/* Contagem discreta dos números */
+function countUp(el) {
+  const target = Number(el.dataset.count);
+  if (reduce || !target) return;
+  const fmt = new Intl.NumberFormat('pt-BR');
+  const t0 = performance.now();
+  const dur = 1100;
+  el.textContent = '0';
+  const tick = now => {
+    const p = Math.min((now - t0) / dur, 1);
+    const eased = 1 - Math.pow(1 - p, 3);
+    el.textContent = fmt.format(Math.round(target * eased));
+    if (p < 1) requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
 
-})
+/* Entrada das seções */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    entry.target.classList.add('is-in');
+    entry.target.querySelectorAll('[data-count]').forEach(countUp);
+    io.unobserve(entry.target);
+  });
+}, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('[data-reveal]').forEach(el => io.observe(el));
+
+/* Link ativo no menu */
+const links = [...nav.querySelectorAll('a')];
+const spy = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    links.forEach(a => a.classList.toggle('is-active', a.getAttribute('href') === '#' + entry.target.id));
+  });
+}, { rootMargin: '-45% 0px -50% 0px' });
+document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
