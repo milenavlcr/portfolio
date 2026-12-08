@@ -522,7 +522,7 @@ mark { background: var(--accent); color: var(--ink); padding: 0 .15em; }
 .q-big blockquote { margin: 0; }
 .q-big p { font-family: var(--serif); font-size: clamp(30px, 3.8vw, 58px); line-height: 1.06; letter-spacing: -.015em; }
 .q-big figcaption, .q figcaption { display: flex; align-items: center; gap: 14px; margin-top: 28px; }
-.q-big img, .q img { border-radius: 50%; object-fit: cover; filter: grayscale(1); flex: none; }
+.q-big img, .q img { border-radius: 50%; object-fit: cover; flex: none; }
 .q-big img { width: 56px; height: 56px; }
 .q img { width: 40px; height: 40px; }
 .q img.q-logo { filter: none; object-fit: contain; background: #fff; }
