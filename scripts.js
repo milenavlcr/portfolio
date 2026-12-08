@@ -46,7 +46,11 @@ const io = new IntersectionObserver(entries => {
     io.unobserve(entry.target);
   });
 }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
-document.querySelectorAll('[data-reveal]').forEach(el => io.observe(el));
+document.querySelectorAll('[data-reveal], [data-mask]').forEach(el => io.observe(el));
+
+/* Título do topo entra linha a linha assim que a página abre */
+const heroTitle = document.querySelector('.hero-title');
+requestAnimationFrame(() => setTimeout(() => heroTitle.classList.add('is-in'), 80));
 
 /* Link ativo no menu */
 const links = [...nav.querySelectorAll('a')];
