@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sites para pequenos negócios — Milena Valença</title>
+  <meta name="description" content="Sites de uma página para lojas, confeitarias, salões e profissionais que vendem pelo WhatsApp: bonitos no celular, com pedido ou agendamento direto no WhatsApp e fáceis de atualizar.">
+  <meta name="theme-color" content="#141513">
+  <link rel="canonical" href="https://milenavlcr.github.io/portfolio/sites.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Milena Valença">
+  <meta property="og:title" content="Sites para pequenos negócios — Milena Valença">
+  <meta property="og:description" content="Sites de uma página com pedido ou agendamento direto no WhatsApp. Veja exemplos e peça um orçamento.">
+  <meta property="og:url" content="https://milenavlcr.github.io/portfolio/sites.html">
+  <meta property="og:image" content="https://milenavlcr.github.io/portfolio/assets/projetos/severos-desktop.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="assets/favicon-mv.png">
+  <link rel="icon" type="image/png" href="assets/favicon-mv.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css?v=2026-12-10h">
+  <style>
+    /* Página de sites: só o que o styles.css não tem */
+    .hero.hero-sites { grid-template-columns: minmax(0, 1fr); grid-template-areas: "main"; min-height: 92svh; }
+    .hero-sites .hero-foot { grid-template-columns: minmax(0, 52ch) auto; }
+
+    .offer { background: var(--paper); color: var(--ink); }
+    .offer .sec-title em, .steps-sites .sec-title em { color: #7f8263; }
+    .offer .sec-num, .offer .sec-note { color: var(--mineral-d); }
+    .offer-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
+    .offer-grid li { list-style: none; padding: 26px 28px 30px 0; border-bottom: 1px solid var(--line-l); }
+    .offer-grid li + li { padding-left: 28px; border-left: 1px solid var(--line-l); }
+    .offer-grid li:nth-child(3n+1) { padding-left: 0; border-left: 0; }
+    .offer-grid .on { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; color: var(--mineral-d); }
+    .offer-grid b { display: block; margin: 14px 0 8px; font-family: var(--serif); font-weight: 400; font-size: clamp(24px, 2.2vw, 32px); line-height: 1.05; letter-spacing: -.01em; }
+    .offer-grid p { font-size: 15px; color: #3c3e3a; }
+    .offer-for { margin-top: clamp(40px, 5vw, 64px); display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .offer-for span:first-child { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; margin-right: 6px; }
+    .offer-for .chip { border: 1px solid var(--line-l); border-radius: 999px; padding: 7px 14px; font-size: 14px; }
+
+    .work.examples { border-top: 0; padding-top: 0; }
+    .examples .indie:last-child { margin-bottom: 0; }
+
+    .steps-sites { background: var(--paper-2); color: var(--ink); }
+    .steps-sites .sec-num { color: var(--mineral-d); }
+    .steps-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); counter-reset: s; border-top: 1px solid var(--ink); }
+    .steps-list li { list-style: none; padding: 22px 24px 0 0; }
+    .steps-list li + li { padding-left: 24px; border-left: 1px solid var(--line-l); }
+    .steps-list li::before { counter-increment: s; content: "0" counter(s); display: block; font-family: var(--serif); font-size: clamp(44px, 4vw, 64px); line-height: 1; color: #7f8263; }
+    .steps-list b { display: block; margin: 16px 0 8px; font-size: 17px; font-weight: 500; }
+    .steps-list p { font-size: 14.5px; color: #3c3e3a; }
+
+    .closing { text-align: left; }
+    .closing .sec-title { max-width: 14ch; }
+    .closing-row { display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: end; justify-content: space-between; margin-top: clamp(32px, 4vw, 56px); padding-top: 28px; border-top: 1px solid var(--line-d); }
+    .closing-row p { max-width: 52ch; color: rgba(238, 236, 230, .78); font-weight: 300; }
+
+    @media (max-width: 900px) {
+      .offer-grid { grid-template-columns: 1fr 1fr; }
+      .offer-grid li:nth-child(3n+1) { padding-left: 28px; border-left: 1px solid var(--line-l); }
+      .offer-grid li:nth-child(2n+1) { padding-left: 0; border-left: 0; }
+      .steps-list { grid-template-columns: 1fr 1fr; row-gap: 28px; }
+      .steps-list li:nth-child(3) { padding-left: 0; border-left: 0; }
+      .hero-sites .hero-foot { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 560px) {
+      .offer-grid, .steps-list { grid-template-columns: 1fr; }
+      .offer-grid li:nth-child(n), .steps-list li:nth-child(n) { padding-left: 0; border-left: 0; }
+      .steps-list li { padding-top: 18px; border-top: 1px solid var(--line-l); }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+
+  <header class="top" id="top">
+    <a class="brand" href="#hero" aria-label="Milena Valença, sites, início">
+      <span class="brand-seal" aria-hidden="true">m<i>v</i></span>
+      <span class="brand-name">Milena Valença</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Seções">
+      <a href="#o-que-faco">O que eu faço</a>
+      <a href="#exemplos">Exemplos</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#orcamento">Orçamento</a>
+      <a class="nav-cv" href="index.html">Portfólio</a>
+    </nav>
+
+    <a class="top-cta" href="https://wa.me/5581984121813?text=Ol%C3%A1%2C%20Milena!%20Vi%20seus%20sites%20e%20quero%20um%20or%C3%A7amento%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Pedir orçamento</a>
+
+    <button class="menu" type="button" aria-controls="nav" aria-expanded="false">
+      <span class="sr">Abrir menu</span><i></i><i></i>
+    </button>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ ABERTURA ============ -->
+    <section class="hero hero-sites" id="hero" aria-labelledby="hero-title">
+      <div class="hero-main">
+        <p class="hero-role" data-reveal>Sites para pequenos negócios</p>
+
+        <h1 class="hero-title" id="hero-title">
+          <span class="line"><span>Um site que vende</span></span>
+          <span class="line"><span><em>pelo WhatsApp</em>, do</span></span>
+          <span class="line"><span>jeito que você <em>já vende.</em></span></span>
+        </h1>
+
+        <div class="hero-foot" data-reveal>
+          <p class="hero-lede">
+            Crio sites de uma página para lojas, confeitarias, salões e profissionais que vendem pelo WhatsApp e pelo Instagram.
+            Bonitos no celular, com o pedido ou o agendamento chegando pronto na sua conversa.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-accent" href="https://wa.me/5581984121813?text=Ol%C3%A1%2C%20Milena!%20Vi%20seus%20sites%20e%20quero%20um%20or%C3%A7amento%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Pedir orçamento no WhatsApp <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-line" href="#exemplos">Ver exemplos <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ O QUE EU FAÇO ============ -->
+    <section class="offer" id="o-que-faco" aria-labelledby="offer-title">
+      <header class="sec-head">
+        <span class="sec-num">01</span>
+        <h2 id="offer-title" class="sec-title">O que entra <em>no seu site.</em></h2>
+        <p class="sec-note">Cada site parte de como o seu negócio já vende. Estes são os recursos que mais uso.</p>
+      </header>
+
+      <ul class="offer-grid">
+        <li data-reveal><span class="on">01</span><b>Cardápio ou catálogo</b><p>Seus produtos ou serviços organizados, com fotos, descrição e preço quando fizer sentido.</p></li>
+        <li data-reveal><span class="on">02</span><b>Pedido no WhatsApp</b><p>A pessoa escolhe no site e a mensagem chega pronta para você, sem perguntas repetidas.</p></li>
+        <li data-reveal><span class="on">03</span><b>Agendamento</b><p>Para quem atende com hora marcada: a cliente escolhe o procedimento e fala com você pelo WhatsApp.</p></li>
+        <li data-reveal><span class="on">04</span><b>Feito para o celular</b><p>É pelo celular que os seus clientes chegam, então o site é pensado primeiro para a tela pequena.</p></li>
+        <li data-reveal><span class="on">05</span><b>Você atualiza sozinho</b><p>Quando faz sentido, o estoque ou a disponibilidade ficam numa planilha que você muda pelo celular.</p></li>
+        <li data-reveal><span class="on">06</span><b>Sem mensalidade de hospedagem</b><p>O site fica publicado no GitHub Pages, sem custo mensal de servidor.</p></li>
+      </ul>
+
+      <p class="offer-for" data-reveal>
+        <span>Bom para</span>
+        <span class="chip">Lojas de roupas e acessórios</span>
+        <span class="chip">Confeitarias e gelaterias</span>
+        <span class="chip">Salões e estética</span>
+        <span class="chip">Profissionais autônomos</span>
+      </p>
+    </section>
+
+    <!-- ============ EXEMPLOS ============ -->
+    <section class="work" id="exemplos" aria-labelledby="ex-title">
+      <header class="sec-head">
+        <span class="sec-num">02</span>
+        <h2 id="ex-title" class="sec-title">Sites <em>que já fiz.</em></h2>
+        <p class="sec-note">Abra no celular para ver como os clientes deles enxergam.</p>
+      </header>
+
+      <div class="examples">
+      <article class="indie" id="projeto-severos">
+        <div class="indie-stage">
+          <figure class="browser" data-mask>
+            <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>severosgourmet.github.io</span></div>
+            <img src="assets/projetos/severos-desktop.jpg" alt="Site do Severo's Gourmet no computador: abertura com o gelato e o botão Pedir no WhatsApp" loading="lazy" width="1600" height="1000">
+          </figure>
+          <figure class="phone phone-float" data-mask>
+            <img src="assets/projetos/severos-cardapio.jpg" alt="Site do Severo's Gourmet no celular: cardápio com os sabores e a marcação de disponível" loading="lazy" width="646" height="1398">
+          </figure>
+        </div>
+        <div class="indie-body" data-reveal>
+          <div class="indie-head">
+            <p class="mono">Gelateria · <span class="status status-on">no ar</span></p>
+            <h3 class="proj-title">Severo's Gourmet</h3>
+          </div>
+          <dl class="item-facts">
+            <div><dt>O negócio</dt><dd>Gelateria artesanal de Paulista e Olinda que vende pelo WhatsApp.</dd></div>
+            <div><dt>O site</dt><dd>Cardápio, novidades da estação e uma sacola que monta o pedido completo, com endereço e pagamento.</dd></div>
+            <div><dt>No dia a dia</dt><dd>O dono marca cada sabor como Disponível ou Em produção numa planilha, e o site se atualiza sozinho.</dd></div>
+          </dl>
+          <a class="link-arrow" href="https://severosgourmet.github.io/" target="_blank" rel="noopener">Ver o site <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="indie indie-rev" id="projeto-andresa">
+        <div class="indie-stage">
+          <figure class="browser" data-mask>
+            <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>andresalimasobrancelhas.github.io</span></div>
+            <img src="assets/projetos/andresa-desktop.jpg" alt="Site da Andresa Lima no computador: o nome em letras grandes atrás da foto dela e o botão Agendar avaliação" loading="lazy" width="1600" height="1000">
+          </figure>
+          <figure class="phone phone-float" data-mask>
+            <img src="assets/projetos/andresa-mobile.jpg" alt="Site da Andresa Lima no celular, com a foto dela e o nome" loading="lazy" width="646" height="1398">
+          </figure>
+        </div>
+        <div class="indie-body" data-reveal>
+          <div class="indie-head">
+            <p class="mono">Micropigmentação · <span class="status">prévia em aprovação</span></p>
+            <h3 class="proj-title">Andresa Lima</h3>
+          </div>
+          <dl class="item-facts">
+            <div><dt>O negócio</dt><dd>Micropigmentação em Olinda, divulgada por uma página de links feita no Canva.</dd></div>
+            <div><dt>O site</dt><dd>Procedimentos, resultados reais de clientes e agendamento pelo WhatsApp num só lugar.</dd></div>
+            <div><dt>No dia a dia</dt><dd>Um endereço próprio para colocar na bio do Instagram, no lugar da página de links.</dd></div>
+          </dl>
+          <a class="link-arrow" href="https://andresalimasobrancelhas.github.io/" target="_blank" rel="noopener">Ver a prévia <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <!-- ============ COMO FUNCIONA ============ -->
+    <section class="steps-sites" id="como-funciona" aria-labelledby="how-title">
+      <header class="sec-head">
+        <span class="sec-num">03</span>
+        <h2 id="how-title" class="sec-title">Como <em>funciona.</em></h2>
+      </header>
+
+      <ol class="steps-list">
+        <li data-reveal><b>Conversa</b><p>Pelo WhatsApp, entendo o seu negócio, como você vende hoje e o que o site precisa resolver.</p></li>
+        <li data-reveal><b>Proposta</b><p>Você recebe o que entra no site, o prazo e o valor antes de começar.</p></li>
+        <li data-reveal><b>Prévia</b><p>Você vê o site funcionando num link de prévia e pede os ajustes que quiser.</p></li>
+        <li data-reveal><b>No ar</b><p>Publico o site e te mostro como atualizar o que muda no dia a dia.</p></li>
+      </ol>
+    </section>
+
+    <!-- ============ ORÇAMENTO ============ -->
+    <section class="closing" id="orcamento" aria-labelledby="close-title">
+      <h2 id="close-title" class="sec-title">Quer um site <em>assim?</em></h2>
+      <div class="closing-row">
+        <p>Me conte o que você vende e como os clientes te encontram hoje. Eu respondo com uma proposta para o seu negócio.</p>
+        <a class="btn btn-accent" href="https://wa.me/5581984121813?text=Ol%C3%A1%2C%20Milena!%20Vi%20seus%20sites%20e%20quero%20um%20or%C3%A7amento%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Pedir orçamento no WhatsApp <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span class="foot-side">© 2026</span>
+    <p class="credit">site por <span class="credit-mv" aria-hidden="true">m<i>v</i></span> Milena Valença</p>
+    <a class="foot-side foot-top" href="index.html">Ver o portfólio ↗</a>
+  </footer>
+
+  <script src="scripts.js?v=2026-12-10a"></script>
+</body>
+</html>

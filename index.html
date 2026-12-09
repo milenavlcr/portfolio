@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=2026-12-10f">
+  <link rel="stylesheet" href="styles.css?v=2026-12-10h">
 </head>
 
 <body>
@@ -230,114 +230,6 @@
         <h2 id="work-title" class="sec-title">Projetos <em>e estudos de caso.</em></h2>
         <p class="sec-note">O resumo de cada um aparece primeiro. Os detalhes abrem em “Ver detalhes” e “Ver estudo de caso”.</p>
       </header>
-
-      <p class="sub-label" data-reveal>Projetos independentes</p>
-
-      <article class="indie" id="projeto-severos">
-        <div class="indie-stage">
-          <figure class="browser" data-mask>
-            <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>severosgourmet.github.io</span></div>
-            <img src="assets/projetos/severos-desktop.jpg" alt="Site do Severo's Gourmet no computador: abertura com o gelato e o botão Pedir no WhatsApp" loading="lazy" width="1600" height="1000">
-          </figure>
-          <figure class="phone phone-float" data-mask>
-            <img src="assets/projetos/severos-cardapio.jpg" alt="Site do Severo's Gourmet no celular: cardápio com os sabores e a marcação de disponível" loading="lazy" width="646" height="1398">
-          </figure>
-        </div>
-        <div class="indie-body" data-reveal>
-          <div class="indie-head">
-            <p class="mono">Freelance · 2026 · <span class="status status-on">no ar</span></p>
-            <h3 class="proj-title">Severo's Gourmet</h3>
-          </div>
-          <dl class="item-facts">
-            <div><dt>Contexto</dt><dd>Gelateria artesanal de Paulista e Olinda que vende pelo WhatsApp.</dd></div>
-            <div><dt>Minha contribuição</dt><dd>Estrutura, conteúdo e construção do site com Claude Code.</dd></div>
-            <div><dt>Entrega</dt><dd>Site no ar com sacola que envia o pedido pronto ao WhatsApp e estoque no Google Planilhas.</dd></div>
-          </dl>
-          <a class="link-arrow" href="https://severosgourmet.github.io/" target="_blank" rel="noopener">severosgourmet.github.io <span aria-hidden="true">↗</span></a>
-        </div>
-        <details class="more more-wide">
-          <summary><span>Ver detalhes do projeto</span><i aria-hidden="true"></i></summary>
-          <div class="more-body">
-<dl class="psf">
-            <div><dt>Ponto de partida</dt><dd>A loja vende pelo WhatsApp, e os sabores disponíveis mudam conforme a produção. Defini a estrutura do site a partir desse jeito de vender.</dd></div>
-            <div><dt>Solução</dt><dd>Um site de uma página com cardápio, novidades da estação, eventos e uma sacola que monta o pedido completo.</dd></div>
-          </dl>
-<ul class="features">
-            <li><b>Sacola de pedido</b>Vários sabores, endereço e pagamento. O pedido chega pronto no WhatsApp da loja, com a taxa de entrega da cidade.</li>
-            <li><b>Estoque no Google Planilhas</b>O dono marca cada sabor como Disponível ou Em produção pelo celular, e o site se atualiza sozinho.</li>
-            <li><b>Sem custo de hospedagem</b>Publicado no GitHub Pages.</li>
-          </ul>
-<p class="tags">Claude Code · MCP · HTML · CSS · JavaScript · Google Planilhas · GitHub Pages</p>
-<div class="howto" aria-label="Como a planilha, o site e a sacola se conectam">
-          <figure class="howto-step sheet" data-reveal>
-            <p class="howto-n"><span>01</span>O dono atualiza a planilha pelo celular</p>
-            <table>
-              <thead><tr><th scope="col">Sabor</th><th scope="col">Situação</th></tr></thead>
-              <tbody>
-                <tr><td>Biscoff</td><td>Disponível</td></tr>
-                <tr><td>Supermaltine</td><td>Disponível</td></tr>
-                <tr class="is-off"><td>Bolo de rolo com queijo</td><td>Em produção</td></tr>
-                <tr><td>Pistache</td><td>Disponível</td></tr>
-                <tr class="is-off"><td>Delícia de abacaxi</td><td>Em produção</td></tr>
-              </tbody>
-            </table>
-            <figcaption class="fig-cap">Trecho da planilha real publicada, lido em 08/12/2026.</figcaption>
-          </figure>
-          <span class="howto-arrow" aria-hidden="true">→</span>
-          <figure class="howto-step" data-reveal>
-            <p class="howto-n"><span>02</span>O site mostra o que está disponível</p>
-            <div class="phone phone-sm"><img src="assets/projetos/severos-estoque.jpg" alt="Sabor Bolo de rolo com queijo no site, com o aviso Em produção, volta em breve" loading="lazy" width="646" height="760"></div>
-            <figcaption class="fig-cap">Sabor marcado como “Em produção” na planilha.</figcaption>
-          </figure>
-          <span class="howto-arrow" aria-hidden="true">→</span>
-          <figure class="howto-step" data-reveal>
-            <p class="howto-n"><span>03</span>A cliente monta a sacola</p>
-            <div class="phone phone-sm"><img src="assets/projetos/severos-sacola.jpg" alt="Sacola do site com Biscoff e Pistache e o formulário de entrega" loading="lazy" width="646" height="1100"></div>
-            <figcaption class="fig-cap">Sabores, endereço, cidade e pagamento. O pedido sai pronto para o WhatsApp da loja, com a taxa da cidade.</figcaption>
-          </figure>
-        </div>
-          </div>
-        </details>
-      </article>
-
-      <article class="indie indie-rev" id="projeto-andresa">
-        <div class="indie-stage">
-          <figure class="browser" data-mask>
-            <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>andresalimasobrancelhas.github.io</span></div>
-            <img src="assets/projetos/andresa-desktop.jpg" alt="Site da Andresa Lima no computador: o nome em letras grandes atrás da foto dela e o botão Agendar avaliação" loading="lazy" width="1600" height="1000">
-          </figure>
-          <figure class="phone phone-float" data-mask>
-            <img src="assets/projetos/andresa-mobile.jpg" alt="Site da Andresa Lima no celular, com a foto dela e o nome" loading="lazy" width="646" height="1398">
-          </figure>
-        </div>
-        <div class="indie-body" data-reveal>
-          <div class="indie-head">
-            <p class="mono">Freelance · 2026 · <span class="status">prévia em aprovação</span></p>
-            <h3 class="proj-title">Andresa Lima</h3>
-          </div>
-          <dl class="item-facts">
-            <div><dt>Contexto</dt><dd>Micropigmentação em Olinda, divulgada por uma página de links feita no Canva.</dd></div>
-            <div><dt>Minha contribuição</dt><dd>Estrutura e construção de um site próprio com Claude Code.</dd></div>
-            <div><dt>Entrega</dt><dd>Procedimentos, resultados reais e agendamento pelo WhatsApp num só lugar.</dd></div>
-          </dl>
-          <a class="link-arrow" href="https://andresalimasobrancelhas.github.io/" target="_blank" rel="noopener">andresalimasobrancelhas.github.io <span aria-hidden="true">↗</span></a>
-        </div>
-        <details class="more more-wide">
-          <summary><span>Ver detalhes do projeto</span><i aria-hidden="true"></i></summary>
-          <div class="more-body">
-<dl class="psf">
-            <div><dt>Ponto de partida</dt><dd>A Andresa divulgava o trabalho com uma página de links feita no Canva.</dd></div>
-            <div><dt>Solução</dt><dd>Um site próprio que apresenta os procedimentos, mostra resultados reais e leva a cliente direto ao agendamento.</dd></div>
-          </dl>
-<ul class="features">
-            <li><b>Agendamento pelo WhatsApp</b>A cliente escolhe o procedimento e agenda a avaliação. A resposta chega pelo WhatsApp.</li>
-            <li><b>Resultados reais</b>Galeria de antes e depois com fotos de clientes publicadas no Instagram dela, sem filtro.</li>
-            <li><b>Pronta para a busca local</b>Dados estruturados de salão de beleza em Olinda, com dias e horário de atendimento.</li>
-          </ul>
-<p class="tags">Claude Code · HTML · CSS · JavaScript · GitHub Pages</p>
-          </div>
-        </details>
-      </article>
 
       <p class="sub-label" data-reveal>Cases de produto e operações · Yavendió!, 2026</p>
 
@@ -576,6 +468,116 @@
           </div>
         </details>
       </article>
+
+      <p class="sub-label" data-reveal>Projetos independentes</p>
+
+      <article class="indie" id="projeto-severos">
+        <div class="indie-stage">
+          <figure class="browser" data-mask>
+            <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>severosgourmet.github.io</span></div>
+            <img src="assets/projetos/severos-desktop.jpg" alt="Site do Severo's Gourmet no computador: abertura com o gelato e o botão Pedir no WhatsApp" loading="lazy" width="1600" height="1000">
+          </figure>
+          <figure class="phone phone-float" data-mask>
+            <img src="assets/projetos/severos-cardapio.jpg" alt="Site do Severo's Gourmet no celular: cardápio com os sabores e a marcação de disponível" loading="lazy" width="646" height="1398">
+          </figure>
+        </div>
+        <div class="indie-body" data-reveal>
+          <div class="indie-head">
+            <p class="mono">Freelance · 2026 · <span class="status status-on">no ar</span></p>
+            <h3 class="proj-title">Severo's Gourmet</h3>
+          </div>
+          <dl class="item-facts">
+            <div><dt>Contexto</dt><dd>Gelateria artesanal de Paulista e Olinda que vende pelo WhatsApp.</dd></div>
+            <div><dt>Minha contribuição</dt><dd>Estrutura, conteúdo e construção do site com Claude Code.</dd></div>
+            <div><dt>Entrega</dt><dd>Site no ar com sacola que envia o pedido pronto ao WhatsApp e estoque no Google Planilhas.</dd></div>
+          </dl>
+          <a class="link-arrow" href="https://severosgourmet.github.io/" target="_blank" rel="noopener">severosgourmet.github.io <span aria-hidden="true">↗</span></a>
+        </div>
+        <details class="more more-wide">
+          <summary><span>Ver detalhes do projeto</span><i aria-hidden="true"></i></summary>
+          <div class="more-body">
+<dl class="psf">
+            <div><dt>Ponto de partida</dt><dd>A loja vende pelo WhatsApp, e os sabores disponíveis mudam conforme a produção. Defini a estrutura do site a partir desse jeito de vender.</dd></div>
+            <div><dt>Solução</dt><dd>Um site de uma página com cardápio, novidades da estação, eventos e uma sacola que monta o pedido completo.</dd></div>
+          </dl>
+<ul class="features">
+            <li><b>Sacola de pedido</b>Vários sabores, endereço e pagamento. O pedido chega pronto no WhatsApp da loja, com a taxa de entrega da cidade.</li>
+            <li><b>Estoque no Google Planilhas</b>O dono marca cada sabor como Disponível ou Em produção pelo celular, e o site se atualiza sozinho.</li>
+            <li><b>Sem custo de hospedagem</b>Publicado no GitHub Pages.</li>
+          </ul>
+<p class="tags">Claude Code · MCP · HTML · CSS · JavaScript · Google Planilhas · GitHub Pages</p>
+<div class="howto" aria-label="Como a planilha, o site e a sacola se conectam">
+          <figure class="howto-step sheet" data-reveal>
+            <p class="howto-n"><span>01</span>O dono atualiza a planilha pelo celular</p>
+            <table>
+              <thead><tr><th scope="col">Sabor</th><th scope="col">Situação</th></tr></thead>
+              <tbody>
+                <tr><td>Biscoff</td><td>Disponível</td></tr>
+                <tr><td>Supermaltine</td><td>Disponível</td></tr>
+                <tr class="is-off"><td>Bolo de rolo com queijo</td><td>Em produção</td></tr>
+                <tr><td>Pistache</td><td>Disponível</td></tr>
+                <tr class="is-off"><td>Delícia de abacaxi</td><td>Em produção</td></tr>
+              </tbody>
+            </table>
+            <figcaption class="fig-cap">Trecho da planilha real publicada, lido em 08/12/2026.</figcaption>
+          </figure>
+          <span class="howto-arrow" aria-hidden="true">→</span>
+          <figure class="howto-step" data-reveal>
+            <p class="howto-n"><span>02</span>O site mostra o que está disponível</p>
+            <div class="phone phone-sm"><img src="assets/projetos/severos-estoque.jpg" alt="Sabor Bolo de rolo com queijo no site, com o aviso Em produção, volta em breve" loading="lazy" width="646" height="760"></div>
+            <figcaption class="fig-cap">Sabor marcado como “Em produção” na planilha.</figcaption>
+          </figure>
+          <span class="howto-arrow" aria-hidden="true">→</span>
+          <figure class="howto-step" data-reveal>
+            <p class="howto-n"><span>03</span>A cliente monta a sacola</p>
+            <div class="phone phone-sm"><img src="assets/projetos/severos-sacola.jpg" alt="Sacola do site com Biscoff e Pistache e o formulário de entrega" loading="lazy" width="646" height="1100"></div>
+            <figcaption class="fig-cap">Sabores, endereço, cidade e pagamento. O pedido sai pronto para o WhatsApp da loja, com a taxa da cidade.</figcaption>
+          </figure>
+        </div>
+          </div>
+        </details>
+      </article>
+
+      <article class="indie indie-rev" id="projeto-andresa">
+        <div class="indie-stage">
+          <figure class="browser" data-mask>
+            <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>andresalimasobrancelhas.github.io</span></div>
+            <img src="assets/projetos/andresa-desktop.jpg" alt="Site da Andresa Lima no computador: o nome em letras grandes atrás da foto dela e o botão Agendar avaliação" loading="lazy" width="1600" height="1000">
+          </figure>
+          <figure class="phone phone-float" data-mask>
+            <img src="assets/projetos/andresa-mobile.jpg" alt="Site da Andresa Lima no celular, com a foto dela e o nome" loading="lazy" width="646" height="1398">
+          </figure>
+        </div>
+        <div class="indie-body" data-reveal>
+          <div class="indie-head">
+            <p class="mono">Freelance · 2026 · <span class="status">prévia em aprovação</span></p>
+            <h3 class="proj-title">Andresa Lima</h3>
+          </div>
+          <dl class="item-facts">
+            <div><dt>Contexto</dt><dd>Micropigmentação em Olinda, divulgada por uma página de links feita no Canva.</dd></div>
+            <div><dt>Minha contribuição</dt><dd>Estrutura e construção de um site próprio com Claude Code.</dd></div>
+            <div><dt>Entrega</dt><dd>Procedimentos, resultados reais e agendamento pelo WhatsApp num só lugar.</dd></div>
+          </dl>
+          <a class="link-arrow" href="https://andresalimasobrancelhas.github.io/" target="_blank" rel="noopener">andresalimasobrancelhas.github.io <span aria-hidden="true">↗</span></a>
+        </div>
+        <details class="more more-wide">
+          <summary><span>Ver detalhes do projeto</span><i aria-hidden="true"></i></summary>
+          <div class="more-body">
+<dl class="psf">
+            <div><dt>Ponto de partida</dt><dd>A Andresa divulgava o trabalho com uma página de links feita no Canva.</dd></div>
+            <div><dt>Solução</dt><dd>Um site próprio que apresenta os procedimentos, mostra resultados reais e leva a cliente direto ao agendamento.</dd></div>
+          </dl>
+<ul class="features">
+            <li><b>Agendamento pelo WhatsApp</b>A cliente escolhe o procedimento e agenda a avaliação. A resposta chega pelo WhatsApp.</li>
+            <li><b>Resultados reais</b>Galeria de antes e depois com fotos de clientes publicadas no Instagram dela, sem filtro.</li>
+            <li><b>Pronta para a busca local</b>Dados estruturados de salão de beleza em Olinda, com dias e horário de atendimento.</li>
+          </ul>
+<p class="tags">Claude Code · HTML · CSS · JavaScript · GitHub Pages</p>
+          </div>
+        </details>
+      </article>
+
+      <p class="sites-cta" data-reveal>Quer um site assim para o seu negócio? <a class="link-arrow" href="sites.html">Ver como trabalho com sites <span aria-hidden="true">→</span></a></p>
 
       <details class="more more-wide more-tail">
           <summary><span>Outros projetos de produto</span><i aria-hidden="true"></i></summary>

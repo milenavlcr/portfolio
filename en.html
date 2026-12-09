@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=2026-12-10f">
+  <link rel="stylesheet" href="styles.css?v=2026-12-10h">
 </head>
 
 <body>
@@ -230,114 +230,6 @@
         <h2 id="work-title" class="sec-title">Projects <em>&amp; case studies.</em></h2>
         <p class="sec-note">Each one starts with a summary. Open “See details” or “See case study” for the full story.</p>
       </header>
-
-      <p class="sub-label" data-reveal>Independent projects</p>
-
-      <article class="indie" id="projeto-severos">
-        <div class="indie-stage">
-          <figure class="browser" data-mask>
-            <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>severosgourmet.github.io</span></div>
-            <img src="assets/projetos/severos-desktop.jpg" alt="Severo's Gourmet website on desktop: hero with the gelato and the Order on WhatsApp button" loading="lazy" width="1600" height="1000">
-          </figure>
-          <figure class="phone phone-float" data-mask>
-            <img src="assets/projetos/severos-cardapio.jpg" alt="Severo's Gourmet website on mobile: menu with flavors and availability labels" loading="lazy" width="646" height="1398">
-          </figure>
-        </div>
-        <div class="indie-body" data-reveal>
-          <div class="indie-head">
-            <p class="mono">Freelance · 2026 · <span class="status status-on">live</span></p>
-            <h3 class="proj-title">Severo's Gourmet</h3>
-          </div>
-          <dl class="item-facts">
-            <div><dt>Context</dt><dd>Artisanal gelato shop in Paulista and Olinda (Brazil) that sells over WhatsApp.</dd></div>
-            <div><dt>My contribution</dt><dd>Site structure, content and build with Claude Code.</dd></div>
-            <div><dt>Delivered</dt><dd>Live site with a cart that sends a ready-to-go order to WhatsApp, and inventory managed in Google Sheets.</dd></div>
-          </dl>
-          <a class="link-arrow" href="https://severosgourmet.github.io/" target="_blank" rel="noopener">severosgourmet.github.io <span aria-hidden="true">↗</span></a>
-        </div>
-        <details class="more more-wide">
-          <summary><span>See project details</span><i aria-hidden="true"></i></summary>
-          <div class="more-body">
-<dl class="psf">
-            <div><dt>Starting point</dt><dd>The shop sells over WhatsApp, and available flavors change with production. I designed the site's structure around that way of selling.</dd></div>
-            <div><dt>Solution</dt><dd>A one-page site with the menu, seasonal specials, events and a cart that builds the complete order.</dd></div>
-          </dl>
-<ul class="features">
-            <li><b>Order cart</b>Multiple flavors, address and payment. The order lands in the shop's WhatsApp ready to go, with the delivery fee for the customer's city.</li>
-            <li><b>Inventory in Google Sheets</b>The owner marks each flavor as Available or In production from his phone, and the site updates itself.</li>
-            <li><b>No hosting costs</b>Published on GitHub Pages.</li>
-          </ul>
-<p class="tags">Claude Code · MCP · HTML · CSS · JavaScript · Google Sheets · GitHub Pages</p>
-<div class="howto" aria-label="How the spreadsheet, the site and the cart connect">
-          <figure class="howto-step sheet" data-reveal>
-            <p class="howto-n"><span>01</span>The owner updates the sheet from his phone</p>
-            <table>
-              <thead><tr><th scope="col">Flavor</th><th scope="col">Status</th></tr></thead>
-              <tbody>
-                <tr><td>Biscoff</td><td>Available</td></tr>
-                <tr><td>Supermaltine</td><td>Available</td></tr>
-                <tr class="is-off"><td>Bolo de rolo com queijo</td><td>In production</td></tr>
-                <tr><td>Pistachio</td><td>Available</td></tr>
-                <tr class="is-off"><td>Delícia de abacaxi</td><td>In production</td></tr>
-              </tbody>
-            </table>
-            <figcaption class="fig-cap">Excerpt from the actual published sheet, read on Dec 8, 2026.</figcaption>
-          </figure>
-          <span class="howto-arrow" aria-hidden="true">→</span>
-          <figure class="howto-step" data-reveal>
-            <p class="howto-n"><span>02</span>The site shows what's available</p>
-            <div class="phone phone-sm"><img src="assets/projetos/severos-estoque.jpg" alt="The Bolo de rolo com queijo flavor on the site, with an In production, back soon notice" loading="lazy" width="646" height="760"></div>
-            <figcaption class="fig-cap">Flavor marked “In production” in the sheet.</figcaption>
-          </figure>
-          <span class="howto-arrow" aria-hidden="true">→</span>
-          <figure class="howto-step" data-reveal>
-            <p class="howto-n"><span>03</span>The customer fills her cart</p>
-            <div class="phone phone-sm"><img src="assets/projetos/severos-sacola.jpg" alt="The site's cart with Biscoff and Pistachio and the delivery form" loading="lazy" width="646" height="1100"></div>
-            <figcaption class="fig-cap">Flavors, address, city and payment. The order goes out ready for the shop's WhatsApp, with the city's delivery fee.</figcaption>
-          </figure>
-        </div>
-          </div>
-        </details>
-      </article>
-
-      <article class="indie indie-rev" id="projeto-andresa">
-        <div class="indie-stage">
-          <figure class="browser" data-mask>
-            <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>andresalimasobrancelhas.github.io</span></div>
-            <img src="assets/projetos/andresa-desktop.jpg" alt="Andresa Lima website on desktop: her name in large letters behind her photo and the Book an assessment button" loading="lazy" width="1600" height="1000">
-          </figure>
-          <figure class="phone phone-float" data-mask>
-            <img src="assets/projetos/andresa-mobile.jpg" alt="Andresa Lima website on mobile, with her photo and name" loading="lazy" width="646" height="1398">
-          </figure>
-        </div>
-        <div class="indie-body" data-reveal>
-          <div class="indie-head">
-            <p class="mono">Freelance · 2026 · <span class="status">preview pending approval</span></p>
-            <h3 class="proj-title">Andresa Lima</h3>
-          </div>
-          <dl class="item-facts">
-            <div><dt>Context</dt><dd>Permanent makeup studio in Olinda (Brazil), promoted through a link-in-bio page made in Canva.</dd></div>
-            <div><dt>My contribution</dt><dd>Structure and build of a dedicated website with Claude Code.</dd></div>
-            <div><dt>Delivered</dt><dd>Treatments, real results and WhatsApp booking, all in one place.</dd></div>
-          </dl>
-          <a class="link-arrow" href="https://andresalimasobrancelhas.github.io/" target="_blank" rel="noopener">andresalimasobrancelhas.github.io <span aria-hidden="true">↗</span></a>
-        </div>
-        <details class="more more-wide">
-          <summary><span>See project details</span><i aria-hidden="true"></i></summary>
-          <div class="more-body">
-<dl class="psf">
-            <div><dt>Starting point</dt><dd>Andresa promoted her work with a link-in-bio page made in Canva.</dd></div>
-            <div><dt>Solution</dt><dd>A dedicated website that presents her treatments, shows real results and takes clients straight to booking.</dd></div>
-          </dl>
-<ul class="features">
-            <li><b>WhatsApp booking</b>Clients pick a treatment and book an assessment. The reply comes through WhatsApp.</li>
-            <li><b>Real results</b>Before-and-after gallery with unfiltered client photos from her Instagram.</li>
-            <li><b>Ready for local search</b>Structured data for a beauty salon in Olinda, with opening days and hours.</li>
-          </ul>
-<p class="tags">Claude Code · HTML · CSS · JavaScript · GitHub Pages</p>
-          </div>
-        </details>
-      </article>
 
       <p class="sub-label" data-reveal>Product &amp; operations case studies · Yavendió!, 2026</p>
 
@@ -576,6 +468,116 @@
           </div>
         </details>
       </article>
+
+      <p class="sub-label" data-reveal>Independent projects</p>
+
+      <article class="indie" id="projeto-severos">
+        <div class="indie-stage">
+          <figure class="browser" data-mask>
+            <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>severosgourmet.github.io</span></div>
+            <img src="assets/projetos/severos-desktop.jpg" alt="Severo's Gourmet website on desktop: hero with the gelato and the Order on WhatsApp button" loading="lazy" width="1600" height="1000">
+          </figure>
+          <figure class="phone phone-float" data-mask>
+            <img src="assets/projetos/severos-cardapio.jpg" alt="Severo's Gourmet website on mobile: menu with flavors and availability labels" loading="lazy" width="646" height="1398">
+          </figure>
+        </div>
+        <div class="indie-body" data-reveal>
+          <div class="indie-head">
+            <p class="mono">Freelance · 2026 · <span class="status status-on">live</span></p>
+            <h3 class="proj-title">Severo's Gourmet</h3>
+          </div>
+          <dl class="item-facts">
+            <div><dt>Context</dt><dd>Artisanal gelato shop in Paulista and Olinda (Brazil) that sells over WhatsApp.</dd></div>
+            <div><dt>My contribution</dt><dd>Site structure, content and build with Claude Code.</dd></div>
+            <div><dt>Delivered</dt><dd>Live site with a cart that sends a ready-to-go order to WhatsApp, and inventory managed in Google Sheets.</dd></div>
+          </dl>
+          <a class="link-arrow" href="https://severosgourmet.github.io/" target="_blank" rel="noopener">severosgourmet.github.io <span aria-hidden="true">↗</span></a>
+        </div>
+        <details class="more more-wide">
+          <summary><span>See project details</span><i aria-hidden="true"></i></summary>
+          <div class="more-body">
+<dl class="psf">
+            <div><dt>Starting point</dt><dd>The shop sells over WhatsApp, and available flavors change with production. I designed the site's structure around that way of selling.</dd></div>
+            <div><dt>Solution</dt><dd>A one-page site with the menu, seasonal specials, events and a cart that builds the complete order.</dd></div>
+          </dl>
+<ul class="features">
+            <li><b>Order cart</b>Multiple flavors, address and payment. The order lands in the shop's WhatsApp ready to go, with the delivery fee for the customer's city.</li>
+            <li><b>Inventory in Google Sheets</b>The owner marks each flavor as Available or In production from his phone, and the site updates itself.</li>
+            <li><b>No hosting costs</b>Published on GitHub Pages.</li>
+          </ul>
+<p class="tags">Claude Code · MCP · HTML · CSS · JavaScript · Google Sheets · GitHub Pages</p>
+<div class="howto" aria-label="How the spreadsheet, the site and the cart connect">
+          <figure class="howto-step sheet" data-reveal>
+            <p class="howto-n"><span>01</span>The owner updates the sheet from his phone</p>
+            <table>
+              <thead><tr><th scope="col">Flavor</th><th scope="col">Status</th></tr></thead>
+              <tbody>
+                <tr><td>Biscoff</td><td>Available</td></tr>
+                <tr><td>Supermaltine</td><td>Available</td></tr>
+                <tr class="is-off"><td>Bolo de rolo com queijo</td><td>In production</td></tr>
+                <tr><td>Pistachio</td><td>Available</td></tr>
+                <tr class="is-off"><td>Delícia de abacaxi</td><td>In production</td></tr>
+              </tbody>
+            </table>
+            <figcaption class="fig-cap">Excerpt from the actual published sheet, read on Dec 8, 2026.</figcaption>
+          </figure>
+          <span class="howto-arrow" aria-hidden="true">→</span>
+          <figure class="howto-step" data-reveal>
+            <p class="howto-n"><span>02</span>The site shows what's available</p>
+            <div class="phone phone-sm"><img src="assets/projetos/severos-estoque.jpg" alt="The Bolo de rolo com queijo flavor on the site, with an In production, back soon notice" loading="lazy" width="646" height="760"></div>
+            <figcaption class="fig-cap">Flavor marked “In production” in the sheet.</figcaption>
+          </figure>
+          <span class="howto-arrow" aria-hidden="true">→</span>
+          <figure class="howto-step" data-reveal>
+            <p class="howto-n"><span>03</span>The customer fills her cart</p>
+            <div class="phone phone-sm"><img src="assets/projetos/severos-sacola.jpg" alt="The site's cart with Biscoff and Pistachio and the delivery form" loading="lazy" width="646" height="1100"></div>
+            <figcaption class="fig-cap">Flavors, address, city and payment. The order goes out ready for the shop's WhatsApp, with the city's delivery fee.</figcaption>
+          </figure>
+        </div>
+          </div>
+        </details>
+      </article>
+
+      <article class="indie indie-rev" id="projeto-andresa">
+        <div class="indie-stage">
+          <figure class="browser" data-mask>
+            <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>andresalimasobrancelhas.github.io</span></div>
+            <img src="assets/projetos/andresa-desktop.jpg" alt="Andresa Lima website on desktop: her name in large letters behind her photo and the Book an assessment button" loading="lazy" width="1600" height="1000">
+          </figure>
+          <figure class="phone phone-float" data-mask>
+            <img src="assets/projetos/andresa-mobile.jpg" alt="Andresa Lima website on mobile, with her photo and name" loading="lazy" width="646" height="1398">
+          </figure>
+        </div>
+        <div class="indie-body" data-reveal>
+          <div class="indie-head">
+            <p class="mono">Freelance · 2026 · <span class="status">preview pending approval</span></p>
+            <h3 class="proj-title">Andresa Lima</h3>
+          </div>
+          <dl class="item-facts">
+            <div><dt>Context</dt><dd>Permanent makeup studio in Olinda (Brazil), promoted through a link-in-bio page made in Canva.</dd></div>
+            <div><dt>My contribution</dt><dd>Structure and build of a dedicated website with Claude Code.</dd></div>
+            <div><dt>Delivered</dt><dd>Treatments, real results and WhatsApp booking, all in one place.</dd></div>
+          </dl>
+          <a class="link-arrow" href="https://andresalimasobrancelhas.github.io/" target="_blank" rel="noopener">andresalimasobrancelhas.github.io <span aria-hidden="true">↗</span></a>
+        </div>
+        <details class="more more-wide">
+          <summary><span>See project details</span><i aria-hidden="true"></i></summary>
+          <div class="more-body">
+<dl class="psf">
+            <div><dt>Starting point</dt><dd>Andresa promoted her work with a link-in-bio page made in Canva.</dd></div>
+            <div><dt>Solution</dt><dd>A dedicated website that presents her treatments, shows real results and takes clients straight to booking.</dd></div>
+          </dl>
+<ul class="features">
+            <li><b>WhatsApp booking</b>Clients pick a treatment and book an assessment. The reply comes through WhatsApp.</li>
+            <li><b>Real results</b>Before-and-after gallery with unfiltered client photos from her Instagram.</li>
+            <li><b>Ready for local search</b>Structured data for a beauty salon in Olinda, with opening days and hours.</li>
+          </ul>
+<p class="tags">Claude Code · HTML · CSS · JavaScript · GitHub Pages</p>
+          </div>
+        </details>
+      </article>
+
+      <p class="sites-cta" data-reveal>Want a site like this for your business? <a class="link-arrow" href="sites.html">See how I build sites (in Portuguese) <span aria-hidden="true">→</span></a></p>
 
       <details class="more more-wide more-tail">
           <summary><span>Other product projects</span><i aria-hidden="true"></i></summary>
