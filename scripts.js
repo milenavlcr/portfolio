@@ -70,3 +70,30 @@ function openTarget() {
 }
 window.addEventListener('hashchange', openTarget);
 openTarget();
+
+/* Seletor Produto | Sites: cada visitante vê só a parte que interessa */
+const modeBtns = document.querySelectorAll('[data-set-mode]');
+function setMode(mode, keepUrl) {
+  document.body.dataset.mode = mode;
+  document.querySelectorAll('.mode [data-set-mode]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.setMode === mode)));
+  if (!keepUrl) {
+    const url = new URL(location.href);
+    if (mode === 'sites') url.searchParams.set('modo', 'sites'); else url.searchParams.delete('modo');
+    history.replaceState(null, '', url);
+  }
+}
+const startMode = new URLSearchParams(location.search).get('modo') === 'sites' ? 'sites' : 'produto';
+setMode(startMode, true);
+modeBtns.forEach(b => b.addEventListener('click', () => {
+  setMode(b.dataset.setMode);
+  const go = b.dataset.go && document.querySelector(b.dataset.go);
+  if (go) go.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+}));
+/* Um link para algo do outro modo troca o modo antes de rolar */
+function modeForHash() {
+  const el = location.hash && document.querySelector(location.hash);
+  const only = el && el.closest('[data-only]');
+  if (only && only.dataset.only !== document.body.dataset.mode) { setMode(only.dataset.only); el.scrollIntoView(); }
+}
+window.addEventListener('hashchange', modeForHash);
+modeForHash();

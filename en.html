@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=2026-12-10h">
+  <link rel="stylesheet" href="styles.css?v=2026-12-17b">
 </head>
 
 <body>
@@ -42,10 +42,10 @@
     </a>
 
     <nav class="nav" id="nav" aria-label="Sections">
-      <a href="#resultados">Results</a>
-      <a href="#experiencia">Experience</a>
+      <a href="#resultados" data-only="produto">Results</a>
+      <a href="#experiencia" data-only="produto">Experience</a>
       <a href="#projetos">Projects &amp; case studies</a>
-      <a href="#metodo">Method</a>
+      <a href="#metodo" data-only="produto">Method</a>
       <a href="#recomendacoes">Recommendations</a>
       <a href="#contato">Contact</a>
       <a class="nav-cv" href="public/document/CV Milena Valença - Produto.pdf" target="_blank" rel="noopener">Résumé (PDF, Portuguese)</a>
@@ -80,7 +80,9 @@
       </div>
 
       <div class="hero-main">
-        <p class="hero-role" data-reveal>Product &amp; AI Operations <span aria-hidden="true">|</span> Customer Experience</p>
+        <div class="mode" role="group" aria-label="Choose what to see"><button type="button" data-set-mode="produto" aria-pressed="true">Product & CX</button><button type="button" data-set-mode="sites" aria-pressed="false">Sites & support</button></div>
+        <p class="hero-role" data-only="produto" data-reveal>Product &amp; AI Operations <span aria-hidden="true">|</span> Customer Experience</p>
+        <p class="hero-role" data-only="sites">Sites for small businesses <span aria-hidden="true">|</span> Tech support</p>
 
         <h1 class="hero-title">
           <span class="line"><span>From customer</span></span>
@@ -89,20 +91,22 @@
         </h1>
 
         <div class="hero-foot" data-reveal>
-          <p class="hero-lede">
+          <p class="hero-lede" data-only="produto">
             I work across Product Operations, AI implementation and Customer Experience in SaaS:
             I investigate the problem with data, define the path forward and follow the fix all the way to production, alongside Product and Engineering.
           </p>
-          <div class="hero-ctas">
+          <p class="hero-lede" data-only="sites">I build sites for small businesses that sell on WhatsApp, and I do computer tech support with a written report and warranty.</p>
+          <div class="hero-ctas" data-only="produto">
             <a class="btn btn-accent" href="#projetos">See projects &amp; case studies <span aria-hidden="true">↓</span></a>
             <a class="btn btn-line" href="https://calendar.app.google/kcjK7aw3rtmjyRnf8" target="_blank" rel="noopener">Book a call <span aria-hidden="true">↗</span></a>
           </div>
+          <div class="hero-ctas" data-only="sites"><a class="btn btn-accent" href="#projetos">See sites & support <span aria-hidden="true">↓</span></a><a class="btn btn-line" href="sites.html">Get a quote <span aria-hidden="true">↗</span></a></div>
         </div>
       </div>
     </section>
 
     <!-- ============ 2. RESULTS ============ -->
-    <section class="results" id="resultados" aria-labelledby="results-title">
+    <section class="results" id="resultados" data-only="produto" aria-labelledby="results-title">
       <header class="sec-head">
         <span class="sec-num">01</span>
         <h2 id="results-title" class="sec-title">Results, <em>in context.</em></h2>
@@ -135,7 +139,7 @@
     </section>
 
     <!-- ============ 3. EXPERIENCE ============ -->
-    <section class="exp" id="experiencia" aria-labelledby="exp-title">
+    <section class="exp" id="experiencia" data-only="produto" aria-labelledby="exp-title">
       <header class="sec-head">
         <span class="sec-num">02</span>
         <h2 id="exp-title" class="sec-title">Professional <em>experience.</em></h2>
@@ -162,12 +166,6 @@
             </li>
           </ol>
 
-          <ul class="ticks">
-            <li>Rolled out the AI Sales Agent for Latin American customers, from technical onboarding to Go Live.</li>
-            <li>Investigated bugs with data and wrote clear tickets for Product and Engineering.</li>
-            <li>Triaged platform bugs vs. configuration fixes before escalating.</li>
-          </ul>
-
           <p class="job-wins"><span class="mono">Highlights</span>
             <a href="#caso-vitrine">storefront that became a feature</a>
             <a href="#caso-conta">strategic account</a>
@@ -177,6 +175,11 @@
           <details class="more ">
           <summary><span>More about Yavendió!</span><i aria-hidden="true"></i></summary>
           <div class="more-body">
+            <ul class="ticks">
+            <li>Rolled out the AI Sales Agent for Latin American customers, from technical onboarding to Go Live.</li>
+            <li>Investigated bugs with data and wrote clear tickets for Product and Engineering.</li>
+            <li>Triaged platform bugs vs. configuration fixes before escalating.</li>
+          </ul>
             <dl class="owned">
               <div><dt>Catalogs</dt><dd>Added over 500 products (531), with 1,562 variants and 1,383 photos, across 9 stores. For one of them, the catalog went from 215 to 500 products in a single day. These are new listings, separate from the 919 products reorganized in the Chik Bijux case.</dd></div>
               <div><dt>Brazil Community</dt><dd>Hosted the weekly Q&amp;A for the Yavendió! Brasil Community with merchants.</dd></div>
@@ -195,7 +198,6 @@
             <h3 class="t-title">Freelance · AI-built websites</h3>
             <p class="t-sub">Severo's Gourmet and Andresa Lima</p>
           </div>
-          <p class="t-text">Websites for small businesses that sell and take bookings over WhatsApp. <a href="#projetos">See projects</a></p>
         </article>
 
         <article class="t-row" data-reveal>
@@ -204,7 +206,6 @@
             <h3 class="t-title">Sopha Tecnologia</h3>
             <p class="t-sub">User Experience Jr (CX &amp; UX) · Tier 1 Support</p>
           </div>
-          <p class="t-text">SaaS for retail stores. I was the customers' first point of contact and mapped the gap between what the product promised and how it was actually used, with recommendations on adoption and usability.</p>
         </article>
 
         <article class="t-row" data-reveal>
@@ -213,7 +214,6 @@
             <h3 class="t-title">Cartão de TODOS</h3>
             <p class="t-sub">Customer Relationship &amp; Collections Analyst · Data Quality &amp; CX Operations Analyst</p>
           </div>
-          <p class="t-text">Almost five years in customer relationship, retention, data quality and operations, including informal leadership of the reconciliation team.</p>
         </article>
       </div>
 
@@ -228,22 +228,19 @@
       <header class="sec-head">
         <span class="sec-num">03</span>
         <h2 id="work-title" class="sec-title">Projects <em>&amp; case studies.</em></h2>
-        <p class="sec-note">Each one starts with a summary. Open “See details” or “See case study” for the full story.</p>
       </header>
 
-      <p class="sub-label" data-reveal>Product &amp; operations case studies · Yavendió!, 2026</p>
+      <p class="sub-label" data-only="produto" data-reveal>Product &amp; operations case studies · Yavendió!, 2026</p>
 
-      <article class="item" id="caso-vitrine">
+      <div class="bento" data-only="produto">
+      <article class="item is-wide" id="caso-vitrine">
         <div class="item-main" data-reveal>
           <span class="item-n">01</span>
           <div class="item-text">
             <p class="mono item-kicker">Discovery &amp; prototype · Chik Bijux</p>
             <h3 class="item-title">Catalog cleanup and a better storefront.</h3>
-            <dl class="item-facts">
-              <div><dt>Context</dt><dd>919 products across 13 overlapping categories, with no single link to share.</dd></div>
-              <div><dt>My contribution</dt><dd>Catalog mapping, a proposal for 6 main categories and a mobile prototype.</dd></div>
-              <div><dt>Result</dt><dd>The proposal became the platform's category storefront, now live at Chik Bijux.</dd></div>
-            </dl>
+            <p class="item-one">The proposal became the platform's category storefront, now live at Chik Bijux.</p>
+            <p class="item-big"><b>919 → 6</b><span>products in 13 categories → 6 main ones</span></p>
 
           </div>
           <div class="item-visual"><figure class="item-img"><img src="assets/projetos/chik-bijux.jpg" alt="Chik Bijux's category storefront, live" loading="lazy" width="1600" height="1000"></figure></div>
@@ -251,6 +248,11 @@
         <details class="more ">
           <summary><span>See case study</span><i aria-hidden="true"></i></summary>
           <div class="more-body">
+            <dl class="item-facts">
+              <div><dt>Context</dt><dd>919 products across 13 overlapping categories, with no single link to share.</dd></div>
+              <div><dt>My contribution</dt><dd>Catalog mapping, a proposal for 6 main categories and a mobile prototype.</dd></div>
+              <div><dt>Result</dt><dd>The proposal became the platform's category storefront, now live at Chik Bijux.</dd></div>
+            </dl>
 <div class="case-visual cv-catalog">
           <figure class="cmp" data-reveal aria-label="Current categories compared with the proposal">
             <div class="cmp-col cmp-before">
@@ -314,11 +316,7 @@
           <div class="item-text">
             <p class="mono item-kicker">Investigation &amp; prioritization · Brazil and Peru</p>
             <h3 class="item-title">Engine vs. configuration: not every bug is a bug.</h3>
-            <dl class="item-facts">
-              <div><dt>Context</dt><dd>Cases reached Engineering labeled as “bugs”, but some were really store configuration issues.</dd></div>
-              <div><dt>My contribution</dt><dd>A criterion to classify each case before escalating; 8 agent fixes across 7 stores.</dd></div>
-              <div><dt>Result</dt><dd>3 unnecessary escalations to Engineering avoided.</dd></div>
-            </dl>
+            <p class="item-one">3 unnecessary escalations to Engineering avoided.</p>
 
           </div>
           <div class="item-visual"><div class="item-stat"><span class="r-num">3</span><span class="item-stat-cap">escalations avoided</span></div></div>
@@ -326,6 +324,11 @@
         <details class="more ">
           <summary><span>See case study</span><i aria-hidden="true"></i></summary>
           <div class="more-body">
+            <dl class="item-facts">
+              <div><dt>Context</dt><dd>Cases reached Engineering labeled as “bugs”, but some were really store configuration issues.</dd></div>
+              <div><dt>My contribution</dt><dd>A criterion to classify each case before escalating; 8 agent fixes across 7 stores.</dd></div>
+              <div><dt>Result</dt><dd>3 unnecessary escalations to Engineering avoided.</dd></div>
+            </dl>
 <div class="case-split">
           <figure class="fork" data-reveal aria-label="How the criterion sorts cases">
             <p class="fork-in"><span class="mono">input</span>Case comes in as a “bug”</p>
@@ -363,11 +366,7 @@
           <div class="item-text">
             <p class="mono item-kicker">Execution with Engineering · account at risk of churn</p>
             <h3 class="item-title">A strategic account: 29 cases organized and 13 tickets shipped to production in 12 days.</h3>
-            <dl class="item-facts">
-              <div><dt>Context</dt><dd>A strategic store at risk of churning, with several open issues at once.</dd></div>
-              <div><dt>My contribution</dt><dd>Gathered 29 cases, turned them into 15 tickets and followed each one with the tech team.</dd></div>
-              <div><dt>Result</dt><dd>13 of the 15 tickets shipped to production in 12 days.</dd></div>
-            </dl>
+            <p class="item-one">13 of the 15 tickets shipped to production in 12 days.</p>
 
           </div>
           <div class="item-visual"><div class="item-stat item-seq"><span class="r-num">29</span><i>→</i><span class="r-num">15</span><i>→</i><span class="r-num r-hl">13</span><span class="item-stat-cap">cases → tickets → in production · 12 days</span></div></div>
@@ -375,6 +374,11 @@
         <details class="more ">
           <summary><span>See case study</span><i aria-hidden="true"></i></summary>
           <div class="more-body">
+            <dl class="item-facts">
+              <div><dt>Context</dt><dd>A strategic store at risk of churning, with several open issues at once.</dd></div>
+              <div><dt>My contribution</dt><dd>Gathered 29 cases, turned them into 15 tickets and followed each one with the tech team.</dd></div>
+              <div><dt>Result</dt><dd>13 of the 15 tickets shipped to production in 12 days.</dd></div>
+            </dl>
 <div class="case-split">
           <figure class="tline" data-reveal aria-label="Case timeline: 29 cases, 15 tickets, 13 in production in 12 days">
             <ol>
@@ -418,20 +422,19 @@
           </div>
         </details>
       </article>
+      </div>
 
-      <p class="sub-label" data-reveal>AI projects · Yavendió!, 2026</p>
+      <p class="sub-label" data-only="produto" data-reveal>AI projects · Yavendió!, 2026</p>
 
+      <div class="bento" data-only="produto">
       <article class="item" id="projeto-aicade">
         <div class="item-main" data-reveal>
           <span class="item-n">04</span>
           <div class="item-text">
             <p class="mono item-kicker">Owner · multi-agent</p>
             <h3 class="item-title">AI-CADE</h3>
-            <dl class="item-facts">
-              <div><dt>Context</dt><dd>Behavior failures in the AI sales agents had to be investigated case by case.</dd></div>
-              <div><dt>My contribution</dt><dd>Built a multi-agent system that investigates 5 layers of each case.</dd></div>
-              <div><dt>Result</dt><dd>Root cause backed by evidence, plus a call on whether to escalate.</dd></div>
-            </dl>
+            <p class="item-one">Root cause backed by evidence, plus a call on whether to escalate.</p>
+            <p class="item-big"><b>5</b><span>layers investigated down to the root cause</span></p>
             <a class="link-arrow" href="assets/ai-cade-demo.mp4" target="_blank" rel="noopener">watch the video demo <span aria-hidden="true">↗</span></a>
           </div>
           <div class="item-visual"><figure class="item-img"><img src="assets/projetos/ai-cade.jpg" alt="AI-CADE showing a case diagnosis across 5 layers" loading="lazy" width="1600" height="1000"></figure></div>
@@ -439,6 +442,11 @@
         <details class="more ">
           <summary><span>See details</span><i aria-hidden="true"></i></summary>
           <div class="more-body">
+            <dl class="item-facts">
+              <div><dt>Context</dt><dd>Behavior failures in the AI sales agents had to be investigated case by case.</dd></div>
+              <div><dt>My contribution</dt><dd>Built a multi-agent system that investigates 5 layers of each case.</dd></div>
+              <div><dt>Result</dt><dd>Root cause backed by evidence, plus a call on whether to escalate.</dd></div>
+            </dl>
             <p class="proj-text">A case where the AI “answered wrong” goes through several agents that investigate <mark>5 layers</mark> and return the root cause with evidence, plus a call on whether to escalate.</p>
             <p class="tags">Claude · Multi-agent · Prompt engineering</p>
           </div>
@@ -451,11 +459,7 @@
           <div class="item-text">
             <p class="mono item-kicker">Metric integrity</p>
             <h3 class="item-title">The AI sale that wasn't.</h3>
-            <dl class="item-facts">
-              <div><dt>Context</dt><dd>A report to a store was about to say the AI had sold R$33K.</dd></div>
-              <div><dt>My contribution</dt><dd>Matched every order against its source conversation before the report went out.</dd></div>
-              <div><dt>Result</dt><dd>63 of 64 orders had been placed with the AI paused. The wrong number never went out.</dd></div>
-            </dl>
+            <p class="item-one">63 of 64 orders had been placed with the AI paused. The wrong number never went out.</p>
 
           </div>
           <div class="item-visual"><figure class="item-img"><img src="assets/projetos/metrica.jpg" alt="64 orders, 63 of them placed with the AI paused" loading="lazy" width="1600" height="1000"></figure></div>
@@ -463,15 +467,21 @@
         <details class="more ">
           <summary><span>See details</span><i aria-hidden="true"></i></summary>
           <div class="more-body">
+            <dl class="item-facts">
+              <div><dt>Context</dt><dd>A report to a store was about to say the AI had sold R$33K.</dd></div>
+              <div><dt>My contribution</dt><dd>Matched every order against its source conversation before the report went out.</dd></div>
+              <div><dt>Result</dt><dd>63 of 64 orders had been placed with the AI paused. The wrong number never went out.</dd></div>
+            </dl>
             <p class="proj-text">Before a report claimed the AI had sold R$33K, I matched every order against its source conversation: <mark>63 of 64</mark> had been placed with the AI paused. The wrong number never went out.</p>
             <p class="tags">Data analysis · Store not identified</p>
           </div>
         </details>
       </article>
+      </div>
 
-      <p class="sub-label" data-reveal>Independent projects</p>
+      <p class="sub-label" data-only="sites" data-reveal>Independent projects</p>
 
-      <article class="indie" id="projeto-severos">
+      <article class="indie" id="projeto-severos" data-only="sites">
         <div class="indie-stage">
           <figure class="browser" data-mask>
             <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>severosgourmet.github.io</span></div>
@@ -538,7 +548,7 @@
         </details>
       </article>
 
-      <article class="indie indie-rev" id="projeto-andresa">
+      <article class="indie indie-rev" id="projeto-andresa" data-only="sites">
         <div class="indie-stage">
           <figure class="browser" data-mask>
             <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>andresalimasobrancelhas.github.io</span></div>
@@ -577,34 +587,40 @@
         </details>
       </article>
 
-      <p class="sites-cta" data-reveal>Want a site like this for your business? <a class="link-arrow" href="sites.html">See how I build sites (in Portuguese) <span aria-hidden="true">→</span></a></p>
+      <p class="sites-cta" data-only="sites" data-reveal>Want a site like this for your business? <a class="link-arrow" href="sites.html">See how I build sites (in Portuguese) <span aria-hidden="true">→</span></a></p>
 
-      <p class="sub-label" data-reveal>Tech support · freelance</p>
+      <p class="sub-label" data-only="sites" data-reveal>Tech support · freelance</p>
 
+      <div class="bento" data-only="sites">
       <article class="item" id="projeto-suporte">
         <div class="item-main" data-reveal>
           <span class="item-n">06</span>
           <div class="item-text">
             <p class="mono item-kicker">Diagnosis · system recovery</p>
             <h3 class="item-title">A laptop that wouldn't get past the BIOS.</h3>
-            <dl class="item-facts">
-              <div><dt>Context</dt><dd>An entry-level laptop stuck in a loop on the firmware setup screen, unable to load Windows.</dd></div>
-              <div><dt>My contribution</dt><dd>Found the root cause (corrupted boot files plus a Secure Boot restriction), recovered the system and tuned it for the hardware.</dd></div>
-              <div><dt>Result</dt><dd>Delivered working, with a technical report, work order and a 90-day warranty.</dd></div>
-            </dl>
+            <p class="item-one">Delivered working, with a technical report, work order and a 90-day warranty.</p>
+            <p class="item-big"><b>10</b><span>interventions documented in the report</span></p>
           </div>
           <div class="item-visual"><figure class="item-img"><img src="assets/projetos/laudo.jpg" alt="Two pages of the technical report: identification, hardware inventory, root cause and the work performed" loading="lazy" width="1600" height="1000"></figure></div>
         </div>
         <details class="more ">
           <summary><span>See details</span><i aria-hidden="true"></i></summary>
           <div class="more-body">
+            <dl class="item-facts">
+              <div><dt>Context</dt><dd>An entry-level laptop stuck in a loop on the firmware setup screen, unable to load Windows.</dd></div>
+              <div><dt>My contribution</dt><dd>Found the root cause (corrupted boot files plus a Secure Boot restriction), recovered the system and tuned it for the hardware.</dd></div>
+              <div><dt>Result</dt><dd>Delivered working, with a technical report, work order and a 90-day warranty.</dd></div>
+            </dl>
             <p class="proj-text">Beyond Windows, I converted the disk from MBR to GPT so the laptop boots even if the BIOS battery fails, set up the business’s thermal order printer, and documented all <mark>10 interventions</mark> plus usage guidelines.</p>
             <p class="tags">BIOS/UEFI · WinRE · MBR → GPT · winget · Thermal printer · Client data hidden</p>
           </div>
         </details>
       </article>
+      </div>
 
-      <details class="more more-wide more-tail">
+      <p class="also" data-only="produto">I also build sites for small businesses and do tech support. <button type="button" class="link-arrow" data-set-mode="sites" data-go="#projetos">See sites & support <span aria-hidden="true">→</span></button></p>
+
+      <details class="more more-wide more-tail" data-only="produto">
           <summary><span>Other product projects</span><i aria-hidden="true"></i></summary>
           <div class="more-body">
 <div class="proj-row"><article class="proj proj-sm">
@@ -625,7 +641,7 @@
     </section>
 
     <!-- ============ 5. ABOUT, METHOD AND TOOLS ============ -->
-    <section class="method" id="metodo" aria-labelledby="method-title">
+    <section class="method" id="metodo" data-only="produto" aria-labelledby="method-title">
       <header class="sec-head">
         <span class="sec-num">04</span>
         <h2 id="method-title" class="sec-title">How I work. <em>I make the call.</em></h2>
@@ -638,8 +654,13 @@
         <li><span class="mono">03</span><h3>Execute &amp; validate</h3><p>Implement, follow through with the team and test until it works.</p></li>
       </ol>
 
+      <div class="stack" data-reveal>
+        <div class="stack-row"><h3 class="h-small">AI I use</h3><ul><li><i class="logo" style="--src:url('assets/logos/claude.svg')" aria-hidden="true"></i>Claude Code</li><li><i class="logo" style="--src:url('assets/logos/openai.svg')" aria-hidden="true"></i>ChatGPT</li><li><i class="logo" style="--src:url('https://cdn.simpleicons.org/googlegemini')" aria-hidden="true"></i>Gemini</li><li><i class="logo" style="--src:url('https://cdn.simpleicons.org/notebooklm')" aria-hidden="true"></i>NotebookLM</li><li><i class="logo" style="--src:url('assets/logos/botpress.svg')" aria-hidden="true"></i>Botpress</li></ul></div>
+        <div class="stack-row"><h3 class="h-small"><i class="logo" style="--src:url('https://cdn.simpleicons.org/modelcontextprotocol')" aria-hidden="true"></i>Connected to Claude via MCP</h3><ul><li><i class="logo" style="--src:url('assets/logos/yavendio.svg')" aria-hidden="true"></i>Yavendió!</li><li><i class="logo" style="--src:url('assets/logos/metabase.svg')" aria-hidden="true"></i>Metabase</li><li><i class="logo" style="--src:url('assets/logos/linear.svg')" aria-hidden="true"></i>Linear</li><li><i class="logo" style="--src:url('assets/logos/slack.svg')" aria-hidden="true"></i>Slack</li><li><i class="logo" style="--src:url('https://cdn.simpleicons.org/gmail')" aria-hidden="true"></i>Gmail</li><li><i class="logo" style="--src:url('https://cdn.simpleicons.org/googlecalendar')" aria-hidden="true"></i>Google Calendar</li><li><i class="logo" style="--src:url('assets/logos/github.svg')" aria-hidden="true"></i>GitHub</li><li><i class="logo" style="--src:url('https://cdn.simpleicons.org/googlechrome')" aria-hidden="true"></i>Browser</li></ul><p class="stack-note">plus 3 skills I built myself</p></div>
+      </div>
+
       <details class="more more-dark">
-          <summary><span>See the full workflow with agents</span><i aria-hidden="true"></i></summary>
+          <summary><span>See the agent workflow, tools and skills</span><i aria-hidden="true"></i></summary>
           <div class="more-body">
 <ol class="rail" aria-label="AI-assisted workflow">
         <li class="rail-step">
@@ -691,12 +712,7 @@
           <p class="rail-who"><span class="who-me">me</span></p>
         </li>
       </ol>
-          </div>
-        </details>
-
-      <div class="tools" data-reveal>
-        <div class="tool-group"><h3 class="h-small">AI &amp; automation</h3><p>
-          <span><i class="logo" style="--src:url('assets/logos/claude.svg')" aria-hidden="true"></i>Claude Code + MCP</span><span><i class="logo" style="--src:url('assets/logos/openai.svg')" aria-hidden="true"></i>ChatGPT</span><span><i class="logo" style="--src:url('https://cdn.simpleicons.org/googlegemini')" aria-hidden="true"></i>Gemini</span><span><i class="logo" style="--src:url('https://cdn.simpleicons.org/notebooklm')" aria-hidden="true"></i>NotebookLM</span><span><i class="logo" style="--src:url('assets/logos/botpress.svg')" aria-hidden="true"></i>Botpress</span><span><i class="logo" style="--src:url('assets/logos/grok.svg')" aria-hidden="true"></i>Grok Bot</span></p></div>
+<div class="tools">
         <div class="tool-group"><h3 class="h-small">Product &amp; data</h3><p>
           <span><i class="logo" style="--src:url('assets/logos/metabase.svg')" aria-hidden="true"></i>Metabase</span><span><i class="logo" style="--src:url('assets/logos/linear.svg')" aria-hidden="true"></i>Linear</span><span><i class="logo" style="--src:url('assets/logos/notion.svg')" aria-hidden="true"></i>Notion</span><span><i class="logo" style="--src:url('assets/logos/googlesheets.svg')" aria-hidden="true"></i>Google Sheets</span></p></div>
         <div class="tool-group"><h3 class="h-small">Websites &amp; prototypes</h3><p>
@@ -704,15 +720,12 @@
         <div class="tool-group"><h3 class="h-small">Support &amp; operations</h3><p>
           <span><i class="logo" style="--src:url('assets/logos/yavendio.svg')" aria-hidden="true"></i>Yavendió! connector</span><span><i class="logo" style="--src:url('assets/logos/slack.svg')" aria-hidden="true"></i>Slack</span><span><i class="logo" style="--src:url('assets/logos/whatsapp.svg')" aria-hidden="true"></i>WhatsApp Business</span><span><i class="logo" style="--src:url('assets/logos/anydesk.svg')" aria-hidden="true"></i>AnyDesk</span></p></div>
       </div>
-
-      <details class="more more-dark">
-          <summary><span>Skills I built for Claude</span><i aria-hidden="true"></i></summary>
-          <div class="more-body">
+<div class="flow-skills"><h3 class="h-small">Skills I built for Claude</h3>
 <ul class="ctx-list ctx-skills">
               <li><i class="logo" style="--src:url('https://cdn.simpleicons.org/modelcontextprotocol')" aria-hidden="true"></i><b>Community Manager BR</b><span>skill · posts, content calendar and campaigns for the Yavendió! Brasil Community</span></li>
               <li><i class="logo" style="--src:url('https://cdn.simpleicons.org/modelcontextprotocol')" aria-hidden="true"></i><b>PDF Catalog</b><span>skill · catalog with the store's branding and an “Order on WhatsApp” button for each item</span></li>
               <li><i class="logo" style="--src:url('https://cdn.simpleicons.org/modelcontextprotocol')" aria-hidden="true"></i><b>Monthly WhatsApp spend</b><span>skill · a store's average spend per month and by category</span></li>
-            </ul>
+            </ul></div>
           </div>
         </details>
     </section>
@@ -776,7 +789,8 @@
 
     <!-- ============ CONTACT ============ -->
     <section class="contact" id="contato" aria-labelledby="contact-title">
-      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Open to opportunities in Product Ops, AI Operations and Customer Experience</p>
+      <p class="eyebrow" data-only="produto"><span class="dot" aria-hidden="true"></span>Open to opportunities in Product Ops, AI Operations and Customer Experience</p>
+      <p class="eyebrow" data-only="sites"><span class="dot" aria-hidden="true"></span>Sites & tech support · quotes on WhatsApp</p>
       <h2 id="contact-title" class="contact-title">Got a real problem <em>to solve?</em></h2>
 
       <div class="contact-grid">
@@ -804,6 +818,6 @@
     <a class="foot-side foot-top" href="#hero">Back to top ↑</a>
   </footer>
 
-  <script src="scripts.js?v=2026-12-10a"></script>
+  <script src="scripts.js?v=2026-12-17a"></script>
 </body>
 </html>
